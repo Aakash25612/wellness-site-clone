@@ -1,36 +1,38 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
 import Logo from "./Logo";
 
 const navItems = [
-  { label: "Home", href: "#" },
-  { label: "About Us", href: "#about" },
-  { label: "Our Clinicians", href: "#clinicians" },
-  { label: "IOP", href: "#iop" },
-  { label: "Psychological Services", href: "#services" },
-  { label: "Peer Support", href: "#peer-support" },
-  { label: "Training & Events", href: "#training" },
-  { label: "Resources", href: "#resources" },
+  { label: "Home", href: "/" },
+  { label: "Meet the Team", href: "/meet-the-team" },
+  { label: "Program Structure", href: "/program-structure" },
+  { label: "Therapies", href: "/therapies" },
+  { label: "FAQ", href: "/faq" },
+  { label: "Admissions", href: "/admissions" },
 ];
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const location = useLocation();
 
   return (
     <nav className="bg-cream py-4 px-4 sticky top-0 z-50 shadow-sm">
       <div className="container mx-auto flex items-center justify-between">
-        <Logo />
+        <Link to="/">
+          <Logo />
+        </Link>
         
         {/* Desktop Navigation */}
-        <ul className="hidden lg:flex items-center gap-6">
+        <ul className="hidden lg:flex items-center gap-8">
           {navItems.map((item) => (
             <li key={item.label}>
-              <a
-                href={item.href}
-                className="nav-link"
+              <Link
+                to={item.href}
+                className={`nav-link ${location.pathname === item.href ? 'border-accent text-accent' : ''}`}
               >
                 {item.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
@@ -50,13 +52,13 @@ const Navigation = () => {
           <ul className="flex flex-col gap-2 px-4">
             {navItems.map((item) => (
               <li key={item.label}>
-                <a
-                  href={item.href}
-                  className="block py-2 nav-link"
+                <Link
+                  to={item.href}
+                  className={`block py-2 nav-link ${location.pathname === item.href ? 'border-accent text-accent' : ''}`}
                   onClick={() => setIsOpen(false)}
                 >
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>

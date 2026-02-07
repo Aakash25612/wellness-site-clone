@@ -20,14 +20,11 @@ const Logo = () => {
       </div>
       {/* Text */}
       <div className="flex flex-col">
-        <span className="font-serif text-lg md:text-xl font-bold text-navy leading-tight tracking-wide">
-          FIRST
+        <span className="font-serif text-base md:text-lg font-bold text-navy leading-tight tracking-wide">
+          THE ULTIMATE
         </span>
-        <span className="font-serif text-lg md:text-xl font-bold text-navy leading-tight tracking-wide">
-          RESPONDER
-        </span>
-        <span className="text-[10px] text-navy/70 uppercase tracking-widest">
-          Psychological Services
+        <span className="font-serif text-base md:text-lg font-bold text-navy leading-tight tracking-wide">
+          WELLNESS PROGRAM
         </span>
       </div>
     </div>

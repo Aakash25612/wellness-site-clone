@@ -7,7 +7,7 @@ const navItems = [
   { label: "Home", href: "/" },
   { label: "Our Team", href: "/our-team" },
   { label: "Program Structure", href: "/program-structure" },
-  { label: "Therapies", href: "/therapies" },
+  { label: "Treatment Approach", href: "/treatment-approach" },
   { label: "FAQ", href: "/faq" },
   { label: "Admissions", href: "/admissions" },
 ];

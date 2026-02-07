@@ -15,9 +15,10 @@ const leadership = {
   ]
 };
 
-// Program & Clinical Leadership
-const programClinicalLeadership = {
-  title: "Program & Clinical Leadership",
+// Clinical Team (Section 1 - Comes First)
+const clinicalTeamSection = {
+  title: "Clinical Team",
+  description: "All clinical treatment is provided by licensed mental health professionals with specialized training in police and public safety psychology.",
   subsections: [
     {
       subtitle: "Medical Director",
@@ -63,14 +64,7 @@ const programClinicalLeadership = {
           bio: "Dr. Hill a licensed and highly experienced police and public safety psychologist and former police officer with specialized training in forensic traumatology and emergency crisis response. She has responded as lead psychologist to more than 500 critical incidents, is the creator of a suicide-prevention assessment scale for law enforcement, and has conducted nationally recognized research on officer wellness and social support. Dr. Hill also serves as a POST-certified academy instructor and has extensive experience treating PTSD, complex trauma, and stress-related disorders in first responders, veterans, and their families."
         }
       ]
-    }
-  ]
-};
-
-// Clinical Team
-const clinicalTeam = {
-  title: "Clinical Team",
-  subsections: [
+    },
     {
       subtitle: "Trauma and Addiction Counselors",
       members: [
@@ -104,14 +98,14 @@ const clinicalTeam = {
   ]
 };
 
-// Wellness Team (from CoachingTeam, excluding Joe and Dr. Millegan)
-const wellnessTeam = {
-  title: "Wellness Team",
+// Peer Support & Wellness Team (Section 2)
+const peerSupportWellnessTeam = {
+  title: "Peer Support & Wellness Team",
   members: [
     { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", bio: "With decades of law enforcement experience, Gabe brings firsthand understanding of the challenges faced by first responders." },
     { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt.", bio: "Ish combines his extensive police background with compassionate peer support expertise." },
     { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective", bio: "London's investigative background and empathetic approach make him an invaluable team member." },
-    { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", bio: "Jason understands the unique pressures of fire service and helps firefighters navigate their healing journey." },
+    { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", bio: "Jason understands the unique pressures of fire service and helps firefighters navigate their recovery." },
     { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt.", bio: "Eric's leadership experience translates into effective support for those in crisis." },
     { name: "Linda & Brian Seitz", role: "Retired Police Captain", bio: "This dynamic duo brings combined decades of police experience and couples counseling expertise." },
     { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center", bio: "Jonathan brings innovative wellness technology and veteran-focused healing approaches." },
@@ -135,8 +129,8 @@ const wellnessTeam = {
     },
     {
       icon: Salad,
-      title: "Integrative Nutrition & Biohacking Coach",
-      description: "Optimize your body and brain through personalized nutrition strategies, gut health support, and cutting-edge biohacking techniques for peak performance."
+      title: "Integrative Nutrition Coach",
+      description: "Optimize your body and brain through personalized nutrition strategies, gut health support, and evidence-based techniques for peak performance."
     },
     {
       icon: Heart,
@@ -145,7 +139,7 @@ const wellnessTeam = {
     },
     {
       icon: Brain,
-      title: "Mindfulness, Meditation & Breathwork Facilitator",
+      title: "Mindfulness & Meditation Facilitator",
       description: "Cultivate calm, clarity, and connection through guided practices that lower cortisol, build focus, and reset your stress response system."
     },
     {
@@ -214,7 +208,7 @@ const OurTeam = () => {
             Our Team
           </h1>
           <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
-            A dedicated team of experts committed to first responder wellness and recovery
+            A dedicated team of licensed professionals and experienced specialists committed to first responder treatment and recovery
           </p>
         </div>
       </section>
@@ -229,17 +223,20 @@ const OurTeam = () => {
         </div>
       </section>
 
-      {/* Program & Clinical Leadership Section */}
+      {/* Clinical Team Section (FIRST) */}
       <section className="py-16 bg-cream-dark">
         <div className="container mx-auto px-4">
-          <h2 className="section-title text-center mb-12">{programClinicalLeadership.title}</h2>
+          <h2 className="section-title text-center mb-4">{clinicalTeamSection.title}</h2>
+          <p className="text-foreground/80 text-lg text-center max-w-4xl mx-auto mb-12">
+            {clinicalTeamSection.description}
+          </p>
           
-          {programClinicalLeadership.subsections.map((subsection, idx) => (
+          {clinicalTeamSection.subsections.map((subsection, idx) => (
             <div key={idx} className="mb-12 last:mb-0">
               <h3 className="font-serif text-2xl text-navy font-medium text-center mb-8">
                 {subsection.subtitle}
               </h3>
-              <div className={`grid gap-6 ${subsection.members.length === 1 ? 'max-w-2xl mx-auto' : 'md:grid-cols-2 lg:grid-cols-2 max-w-5xl mx-auto'}`}>
+              <div className={`grid gap-6 ${subsection.members.length === 1 ? 'max-w-2xl mx-auto' : subsection.members.length <= 2 ? 'md:grid-cols-2 max-w-4xl mx-auto' : 'md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto'}`}>
                 {subsection.members.map((member, index) => (
                   <TeamMemberCard key={index} {...member} />
                 ))}
@@ -249,38 +246,18 @@ const OurTeam = () => {
         </div>
       </section>
 
-      {/* Clinical Team Section */}
+      {/* Peer Support & Wellness Team Section (SECOND) */}
       <section className="py-16 bg-cream">
         <div className="container mx-auto px-4">
-          <h2 className="section-title text-center mb-12">{clinicalTeam.title}</h2>
-          
-          {clinicalTeam.subsections.map((subsection, idx) => (
-            <div key={idx} className="mb-12 last:mb-0">
-              <h3 className="font-serif text-2xl text-navy font-medium text-center mb-8">
-                {subsection.subtitle}
-              </h3>
-              <div className={`grid gap-6 ${subsection.members.length === 1 ? 'max-w-2xl mx-auto' : 'md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto'}`}>
-                {subsection.members.map((member, index) => (
-                  <TeamMemberCard key={index} {...member} />
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Wellness Team Section */}
-      <section className="py-16 bg-cream-dark">
-        <div className="container mx-auto px-4">
-          <h2 className="section-title text-center mb-12">{wellnessTeam.title}</h2>
+          <h2 className="section-title text-center mb-12">{peerSupportWellnessTeam.title}</h2>
           
           {/* Coaching Roles */}
           <div className="mb-16">
             <h3 className="font-serif text-2xl text-navy font-medium text-center mb-8">
-              Our Coaching Team Includes
+              Our Wellness Team Includes
             </h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-              {wellnessTeam.coachingRoles.map((coach, index) => (
+              {peerSupportWellnessTeam.coachingRoles.map((coach, index) => (
                 <div
                   key={index}
                   className="bg-card border border-border rounded-lg p-6 transition-all duration-300 hover:shadow-lg hover:border-accent/50"
@@ -299,13 +276,13 @@ const OurTeam = () => {
             </div>
           </div>
           
-          {/* Wellness Team Members */}
+          {/* Peer Support & Wellness Team Members */}
           <div>
             <h3 className="font-serif text-2xl text-navy font-medium text-center mb-8">
-              Meet Our Wellness Coaches
+              Meet Our Peer Support & Wellness Specialists
             </h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-              {wellnessTeam.members.map((member, index) => (
+              {peerSupportWellnessTeam.members.map((member, index) => (
                 <div
                   key={index}
                   className="bg-card rounded-lg p-6 shadow-md hover:shadow-lg transition-all border border-border"

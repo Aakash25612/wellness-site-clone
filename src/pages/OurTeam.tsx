@@ -1,0 +1,339 @@
+import TopBar from "@/components/TopBar";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
+import { DollarSign, Salad, Heart, Brain, Users, Dumbbell } from "lucide-react";
+
+// Leadership
+const leadership = {
+  title: "Leadership",
+  members: [
+    {
+      name: "Gina Gallivan, Ph.D., ABPP",
+      role: "Founder & Program Architect",
+      bio: "Dr. Gina Gallivan is a Licensed and Board-Certified Police and Public Safety Psychologist. With more than 20 years of experience serving over 100 police and public safety agencies, authoring seven books on first responder psychology and resilience, and leading responses to some of the most significant critical incidents in U.S. history, she is a nationally recognized authority in trauma, peer support, and officer wellness. Her leadership includes senior roles within the International Association of Chiefs of Police, authorship of national guidelines, and the creation of Southern California's Regional Peer Support Program."
+    }
+  ]
+};
+
+// Program & Clinical Leadership
+const programClinicalLeadership = {
+  title: "Program & Clinical Leadership",
+  subsections: [
+    {
+      subtitle: "Medical Director",
+      members: [
+        {
+          name: "Daniel Duell, M.D.",
+          role: "Board Certified Psychiatrist",
+          bio: "Dr. Duell is a board-certified psychiatrist specializing in trauma- and addiction-focused psychiatric care for first responders, including medication-assisted treatment when indicated. His approach emphasizes precise diagnosis and the lowest effective use of medication within an integrated, whole-person treatment model."
+        },
+        {
+          name: "Jeffrey Millegan, M.D. MPH DFAPA, CAPT(ret)",
+          role: "Board Certified Psychiatrist",
+          bio: "Dr. Millegan recently retired from a 21 year career with the Navy that included 2 tours to Iraq, serving as the Navy Psychiatry Specialty Leader and being awarded the Tri-Service Psychiatry lifetime achievement award, Navy Psychiatry lifetime achievement award and Military Health System Trailblazer Award."
+        },
+        {
+          name: "Joe Stabler",
+          role: "Psychiatric Physician's Assistant, Former Combat Medic & Combat Veteran",
+          bio: "Joe is a board-certified Physician Assistant with extensive experience in psychiatry, addiction medicine, and trauma-informed care, including work in residential, inpatient, and correctional treatment settings. A retired U.S. Army Special Forces medic and former Battalion Medical Officer, he brings deep operational, medical, and leadership expertise to the care of first responders, veterans, and high-risk populations. His clinical approach integrates psychopharmacology, addiction treatment, and lifestyle medicine within a collaborative, whole-person model of care."
+        },
+        {
+          name: "Debbie",
+          role: "Nurse",
+          bio: "Information coming soon."
+        }
+      ]
+    },
+    {
+      subtitle: "Program Director",
+      members: [
+        {
+          name: "Jordan Aronoff",
+          role: "Program Director",
+          bio: "Jordan brings nearly a decade of healthcare leadership experience overseeing inpatient and outpatient treatment programs, with deep expertise in operations, quality assurance, and patient care systems. He has led multidisciplinary teams, managed complex clinical environments, and guided both daily operations and long-term strategic planning to ensure high standards of care, accountability, and program excellence."
+        }
+      ]
+    },
+    {
+      subtitle: "Clinical Director",
+      members: [
+        {
+          name: "Shonna Hill, Psy.D.",
+          role: "Clinical Director",
+          bio: "Dr. Hill a licensed and highly experienced police and public safety psychologist and former police officer with specialized training in forensic traumatology and emergency crisis response. She has responded as lead psychologist to more than 500 critical incidents, is the creator of a suicide-prevention assessment scale for law enforcement, and has conducted nationally recognized research on officer wellness and social support. Dr. Hill also serves as a POST-certified academy instructor and has extensive experience treating PTSD, complex trauma, and stress-related disorders in first responders, veterans, and their families."
+        }
+      ]
+    }
+  ]
+};
+
+// Clinical Team
+const clinicalTeam = {
+  title: "Clinical Team",
+  subsections: [
+    {
+      subtitle: "Trauma and Addiction Counselors",
+      members: [
+        {
+          name: "Alejandro Zavala, Psy.D., LMFT, CAADC II",
+          role: "Trauma and Addiction Counselor",
+          bio: "Dr. Zavala has over 12 years of experience treating trauma, substance use disorders, and stress-related conditions. His clinical work focuses on first responders and high-risk populations, with expertise in suicide prevention, addiction treatment, and culturally competent care. He is known for creating psychologically safe, direct, and effective treatment environments that support recovery, resilience, and long-term functioning."
+        },
+        {
+          name: "Tina Aghai, LMFT",
+          role: "Trauma and Addiction Counselor",
+          bio: "Information coming soon."
+        },
+        {
+          name: "Alan Cortes, LMFT",
+          role: "Trauma and Addiction Counselor",
+          bio: "Information coming soon."
+        }
+      ]
+    },
+    {
+      subtitle: "Behavioral Sleep Medicine Specialist",
+      members: [
+        {
+          name: "Austin Grinberg, Ph.D., DBSM",
+          role: "Behavioral Sleep Medicine Specialist",
+          bio: "Dr. Grinberg is a California-licensed clinical psychologist and board-certified specialist in Behavioral Sleep Medicine, with expertise in treating insomnia, nightmares, circadian rhythm disorders, and sleep disruption related to trauma and stress. He trains healthcare providers in Cognitive Behavioral Therapy for Insomnia and applies evidence-based behavioral medicine to improve sleep, recovery, and overall functioning in high-stress populations."
+        }
+      ]
+    }
+  ]
+};
+
+// Wellness Team (from CoachingTeam, excluding Joe and Dr. Millegan)
+const wellnessTeam = {
+  title: "Wellness Team",
+  members: [
+    { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", bio: "With decades of law enforcement experience, Gabe brings firsthand understanding of the challenges faced by first responders." },
+    { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt.", bio: "Ish combines his extensive police background with compassionate peer support expertise." },
+    { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective", bio: "London's investigative background and empathetic approach make him an invaluable team member." },
+    { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", bio: "Jason understands the unique pressures of fire service and helps firefighters navigate their healing journey." },
+    { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt.", bio: "Eric's leadership experience translates into effective support for those in crisis." },
+    { name: "Linda & Brian Seitz", role: "Retired Police Captain", bio: "This dynamic duo brings combined decades of police experience and couples counseling expertise." },
+    { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center", bio: "Jonathan brings innovative wellness technology and veteran-focused healing approaches." },
+    { name: "George Cruz", role: "Personal Trainer", bio: "George specializes in trauma-informed fitness training that rebuilds physical and mental resilience." },
+    { name: "Braunson Lilly", role: "Nutritionist and Biohacker", bio: "Braunson optimizes healing through cutting-edge nutrition and biohacking strategies." },
+    { name: "Janna Payne", role: "Workers' Comp Specialist", bio: "Janna navigates the complex workers' compensation system to ensure you get the coverage you deserve." },
+    { name: "Jeanine Mangogna", role: "Trauma-Informed Yoga Instructor", bio: "Jeanine guides gentle, body-aware yoga practices designed for trauma recovery." },
+    { name: "Rana Parker", role: "Law Enforcement/Shift Work Specialist", bio: "Rana addresses the unique health challenges of shift work and irregular schedules." },
+    { name: "Dr. Douglas DiSiena", role: "Chiropractic, Brain Wellness & Nutrition", bio: "Dr. DiSiena provides holistic physical and neurological wellness support." },
+    { name: "Sam Reed", role: "Lieutenant/Group Facilitator", bio: "Sam facilitates powerful group sessions that build connection and shared healing." },
+    { name: "Dan Sukol", role: "Chaplain & Retired Police Officer", bio: "Dan provides spiritual support with deep understanding of law enforcement culture." },
+    { name: "Raul Alarcon", role: "Retired Sgt", bio: "Raul brings sergeant-level experience and peer support expertise." },
+    { name: "Sgt. Mark Wershing", role: "Retired Police Helicopter Pilot", bio: "Mark's unique aviation background provides perspective on high-stress operational roles." },
+    { name: "Michelle Tascoe", role: "Financial Coaching", bio: "Michelle helps reduce financial stress through practical coaching and planning." },
+  ],
+  coachingRoles: [
+    {
+      icon: DollarSign,
+      title: "Financial Wellness Coach",
+      description: "Alleviate financial stress with coaching that helps you build a secure financial future, reduce anxiety around money, and align your financial decisions with your long-term well-being."
+    },
+    {
+      icon: Salad,
+      title: "Integrative Nutrition & Biohacking Coach",
+      description: "Optimize your body and brain through personalized nutrition strategies, gut health support, and cutting-edge biohacking techniques for peak performance."
+    },
+    {
+      icon: Heart,
+      title: "Trauma-Informed Yoga Instructor",
+      description: "Reconnect with your body through gentle, trauma-sensitive movement that honors your nervous system and promotes healing from the inside out."
+    },
+    {
+      icon: Brain,
+      title: "Mindfulness, Meditation & Breathwork Facilitator",
+      description: "Cultivate calm, clarity, and connection through guided practices that lower cortisol, build focus, and reset your stress response system."
+    },
+    {
+      icon: Users,
+      title: "Fire & Police Chaplains",
+      description: "Receive optional spiritual support grounded in compassion and confidentiality. Our chaplains are experienced in walking alongside first responders through grief, transition, and meaning-making."
+    },
+    {
+      icon: Dumbbell,
+      title: "Certified Personal Trainers",
+      description: "Rebuild physical resilience, strength, and confidence with training that's safe, empowering, and trauma-informed. Sessions are individualized and focus on restoring balance and energy."
+    },
+  ]
+};
+
+const TeamMemberCard = ({ name, role, bio }: { name: string; role: string; bio: string }) => (
+  <div className="bg-card rounded-lg p-6 shadow-md hover:shadow-lg transition-all border border-border">
+    <div className="w-20 h-20 mx-auto mb-4 bg-navy rounded-full flex items-center justify-center">
+      <span className="font-serif text-xl text-cream font-medium">
+        {name.split(" ").map(n => n[0]).join("").slice(0, 2)}
+      </span>
+    </div>
+    <h3 className="font-serif text-navy font-medium text-xl mb-1 text-center">
+      {name}
+    </h3>
+    <p className="text-accent text-sm text-center mb-3 font-medium">
+      {role}
+    </p>
+    <p className="text-foreground/70 text-sm leading-relaxed">
+      {bio}
+    </p>
+  </div>
+);
+
+const LeaderCard = ({ name, role, bio }: { name: string; role: string; bio: string }) => (
+  <div className="bg-card rounded-lg p-8 shadow-lg border border-accent/20 max-w-4xl mx-auto">
+    <div className="flex flex-col md:flex-row items-center md:items-start gap-6">
+      <div className="w-32 h-32 bg-navy rounded-full flex items-center justify-center flex-shrink-0">
+        <span className="font-serif text-3xl text-cream font-medium">
+          {name.split(" ").map(n => n[0]).join("").slice(0, 2)}
+        </span>
+      </div>
+      <div className="text-center md:text-left">
+        <p className="text-accent font-medium mb-1">{role}</p>
+        <h3 className="font-serif text-navy font-medium text-2xl mb-4">
+          {name}
+        </h3>
+        <p className="text-foreground/70 leading-relaxed">
+          {bio}
+        </p>
+      </div>
+    </div>
+  </div>
+);
+
+const OurTeam = () => {
+  return (
+    <div className="min-h-screen bg-cream">
+      <TopBar />
+      <Navigation />
+      
+      {/* Hero Banner */}
+      <section className="bg-navy py-16 md:py-24">
+        <div className="container mx-auto px-4 text-center">
+          <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-medium mb-6">
+            Our Team
+          </h1>
+          <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
+            A dedicated team of experts committed to first responder wellness and recovery
+          </p>
+        </div>
+      </section>
+
+      {/* Leadership Section */}
+      <section className="py-16 bg-cream">
+        <div className="container mx-auto px-4">
+          <h2 className="section-title text-center mb-12">{leadership.title}</h2>
+          {leadership.members.map((member, index) => (
+            <LeaderCard key={index} {...member} />
+          ))}
+        </div>
+      </section>
+
+      {/* Program & Clinical Leadership Section */}
+      <section className="py-16 bg-cream-dark">
+        <div className="container mx-auto px-4">
+          <h2 className="section-title text-center mb-12">{programClinicalLeadership.title}</h2>
+          
+          {programClinicalLeadership.subsections.map((subsection, idx) => (
+            <div key={idx} className="mb-12 last:mb-0">
+              <h3 className="font-serif text-2xl text-navy font-medium text-center mb-8">
+                {subsection.subtitle}
+              </h3>
+              <div className={`grid gap-6 ${subsection.members.length === 1 ? 'max-w-2xl mx-auto' : 'md:grid-cols-2 lg:grid-cols-2 max-w-5xl mx-auto'}`}>
+                {subsection.members.map((member, index) => (
+                  <TeamMemberCard key={index} {...member} />
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Clinical Team Section */}
+      <section className="py-16 bg-cream">
+        <div className="container mx-auto px-4">
+          <h2 className="section-title text-center mb-12">{clinicalTeam.title}</h2>
+          
+          {clinicalTeam.subsections.map((subsection, idx) => (
+            <div key={idx} className="mb-12 last:mb-0">
+              <h3 className="font-serif text-2xl text-navy font-medium text-center mb-8">
+                {subsection.subtitle}
+              </h3>
+              <div className={`grid gap-6 ${subsection.members.length === 1 ? 'max-w-2xl mx-auto' : 'md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto'}`}>
+                {subsection.members.map((member, index) => (
+                  <TeamMemberCard key={index} {...member} />
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Wellness Team Section */}
+      <section className="py-16 bg-cream-dark">
+        <div className="container mx-auto px-4">
+          <h2 className="section-title text-center mb-12">{wellnessTeam.title}</h2>
+          
+          {/* Coaching Roles */}
+          <div className="mb-16">
+            <h3 className="font-serif text-2xl text-navy font-medium text-center mb-8">
+              Our Coaching Team Includes
+            </h3>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+              {wellnessTeam.coachingRoles.map((coach, index) => (
+                <div
+                  key={index}
+                  className="bg-card border border-border rounded-lg p-6 transition-all duration-300 hover:shadow-lg hover:border-accent/50"
+                >
+                  <div className="w-14 h-14 bg-navy rounded-full flex items-center justify-center mb-4">
+                    <coach.icon className="w-7 h-7 text-cream" />
+                  </div>
+                  <h4 className="font-serif text-navy font-medium text-xl mb-3">
+                    {coach.title}
+                  </h4>
+                  <p className="text-foreground/70 text-sm leading-relaxed">
+                    {coach.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+          
+          {/* Wellness Team Members */}
+          <div>
+            <h3 className="font-serif text-2xl text-navy font-medium text-center mb-8">
+              Meet Our Wellness Coaches
+            </h3>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+              {wellnessTeam.members.map((member, index) => (
+                <div
+                  key={index}
+                  className="bg-card rounded-lg p-6 shadow-md hover:shadow-lg transition-all border border-border"
+                >
+                  <div className="w-16 h-16 mx-auto mb-4 bg-navy rounded-full flex items-center justify-center">
+                    <span className="font-serif text-lg text-cream font-medium">
+                      {member.name.split(" ").map(n => n[0]).join("").slice(0, 2)}
+                    </span>
+                  </div>
+                  <h4 className="font-serif text-navy font-medium text-lg mb-1 text-center">
+                    {member.name}
+                  </h4>
+                  <p className="text-accent text-sm text-center mb-2 font-medium">
+                    {member.role}
+                  </p>
+                  <p className="text-foreground/70 text-xs text-center">
+                    {member.bio}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default OurTeam;

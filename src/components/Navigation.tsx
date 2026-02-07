@@ -5,7 +5,7 @@ import Logo from "./Logo";
 
 const navItems = [
   { label: "Home", href: "/" },
-  { label: "Meet the Team", href: "/meet-the-team" },
+  { label: "Our Team", href: "/our-team" },
   { label: "Program Structure", href: "/program-structure" },
   { label: "Therapies", href: "/therapies" },
   { label: "FAQ", href: "/faq" },

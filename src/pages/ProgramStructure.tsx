@@ -5,11 +5,11 @@ import Footer from "@/components/Footer";
 import { Check } from "lucide-react";
 
 const weeklySchedule = [
-  { day: "Monday", activities: ["Individual Therapy", "Personal Training", "Nutritional Coaching"] },
+  { day: "Monday", activities: ["Individual Therapy", "Personal Training", "Nutritional Counseling"] },
   { day: "Tuesday", activities: ["Group Therapy", "Yoga & Meditation", "Biofeedback Session"] },
   { day: "Wednesday", activities: ["EMDR/CBT Session", "Breathwork", "Peer Support Meeting"] },
-  { day: "Thursday", activities: ["Couples Counseling", "Physical Training", "Wellness Workshop"] },
-  { day: "Friday", activities: ["Integration Session", "Partner Studio Experience", "Check-in & Planning"] },
+  { day: "Thursday", activities: ["Couples/Family Session", "Physical Training", "Clinical Workshop"] },
+  { day: "Friday", activities: ["Integration Session", "Experiential Therapy", "Treatment Planning"] },
 ];
 
 const ProgramStructure = () => {
@@ -25,7 +25,7 @@ const ProgramStructure = () => {
             Program Structure
           </h1>
           <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
-            A 12-week personalized healing journey designed specifically for first responders and trauma survivors.
+            A 12-week structured treatment program designed specifically for first responders and trauma survivors.
           </p>
         </div>
       </section>
@@ -34,9 +34,9 @@ const ProgramStructure = () => {
       <section className="py-16 bg-cream">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center mb-12">
-            <h2 className="section-title mb-6">Your Healing Journey</h2>
+            <h2 className="section-title mb-6">Your Treatment Program</h2>
             <p className="text-foreground/80 text-lg leading-relaxed">
-              Our Intensive Outpatient Program (IOP) is structured to provide comprehensive support while allowing you to maintain your daily responsibilities. The program runs for 12 weeks with flexible scheduling options.
+              Our Intensive Outpatient Program (IOP) is structured to provide comprehensive clinical care while allowing you to maintain your daily responsibilities. The program runs for 12 weeks with flexible scheduling options.
             </p>
           </div>
           
@@ -46,7 +46,7 @@ const ProgramStructure = () => {
                 <span className="font-serif text-2xl text-cream font-bold">12</span>
               </div>
               <h3 className="font-serif text-xl text-navy font-medium mb-2">Weeks</h3>
-              <p className="text-foreground/70">Complete program duration with personalized pacing</p>
+              <p className="text-foreground/70">Complete treatment program with personalized pacing</p>
             </div>
             <div className="bg-card p-8 rounded-lg shadow-md text-center">
               <div className="w-16 h-16 bg-navy rounded-full flex items-center justify-center mx-auto mb-4">
@@ -91,7 +91,7 @@ const ProgramStructure = () => {
               ))}
             </div>
             <p className="text-center text-foreground/60 mt-6 text-sm">
-              * Schedule is customized based on individual needs and availability
+              * Schedule is customized based on individual treatment needs and availability
             </p>
           </div>
         </div>
@@ -106,10 +106,10 @@ const ProgramStructure = () => {
           <h2 className="section-title text-center mb-12">What's Included</h2>
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <div className="space-y-4">
-              <h3 className="font-serif text-xl text-navy font-medium mb-4">Core Services</h3>
+              <h3 className="font-serif text-xl text-navy font-medium mb-4">Clinical Services</h3>
               {[
                 "Individual trauma therapy (CBT, EMDR)",
-                "Group therapy sessions",
+                "Group therapy led by police & public safety psychologists",
                 "Psychiatric support and medication management",
                 "Peer support from retired first responders",
                 "Family and couples counseling"
@@ -123,11 +123,11 @@ const ProgramStructure = () => {
             <div className="space-y-4">
               <h3 className="font-serif text-xl text-navy font-medium mb-4">Wellness Services</h3>
               {[
-                "Personal training and fitness coaching",
-                "Yoga, meditation, and breathwork",
-                "Nutritional counseling and meal planning",
+                "Personal training and physical conditioning",
+                "Trauma-informed yoga and meditation",
+                "Nutritional counseling",
                 "Biofeedback and nervous system regulation",
-                "Partner studio experiences (sauna, float therapy)"
+                "Equine therapy (when clinically appropriate)"
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-3">
                   <Check className="text-accent mt-1 flex-shrink-0" size={20} />

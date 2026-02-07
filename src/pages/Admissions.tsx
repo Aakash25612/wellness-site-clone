@@ -13,7 +13,7 @@ const steps = [
   {
     number: "02",
     title: "Intake Assessment",
-    description: "Meet with our clinical team for a confidential assessment. We'll discuss your history, needs, and goals."
+    description: "Meet with our clinical team for a confidential assessment. We'll discuss your history, needs, and treatment goals."
   },
   {
     number: "03",
@@ -22,13 +22,13 @@ const steps = [
   },
   {
     number: "04",
-    title: "Personalized Plan",
-    description: "We'll create a customized treatment plan tailored to your specific needs and schedule."
+    title: "Treatment Plan",
+    description: "We'll create a customized treatment plan tailored to your specific clinical needs and schedule."
   },
   {
     number: "05",
-    title: "Begin Healing",
-    description: "Start your journey with your dedicated team of clinicians, coaches, and peer support specialists."
+    title: "Begin Treatment",
+    description: "Start your treatment with your dedicated team of licensed clinicians, peer support specialists, and wellness professionals."
   },
 ];
 
@@ -42,7 +42,7 @@ const Admissions = () => {
       <section className="bg-navy py-16 md:py-24">
         <div className="container mx-auto px-4 text-center">
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-medium mb-6">
-            Start Your Healing Journey
+            Start Your Treatment
           </h1>
           <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
             Take the first step toward recovery. Our compassionate team is here to guide you through the admissions process.
@@ -71,9 +71,24 @@ const Admissions = () => {
           </div>
         </div>
       </section>
+
+      {/* Higher Level of Care Notice */}
+      <section className="py-12 bg-cream-dark">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <div className="bg-card border-l-4 border-accent p-6 rounded-r-lg shadow-md">
+            <h3 className="font-serif text-xl text-navy font-medium mb-3">Need Residential or Detox Care?</h3>
+            <p className="text-foreground/80">
+              If a higher level of care such as detox or residential treatment is clinically indicated, our admissions team will assist with assessment, referral, and coordination.
+            </p>
+            <a href="tel:888-797-4268" className="inline-block mt-4 text-accent font-medium hover:underline">
+              Call 888-797-4268 to discuss your options →
+            </a>
+          </div>
+        </div>
+      </section>
       
       {/* Contact Information */}
-      <section className="py-16 bg-cream-dark">
+      <section className="py-16 bg-cream">
         <div className="container mx-auto px-4">
           <h2 className="section-title text-center mb-12">Contact Information</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
@@ -91,8 +106,8 @@ const Admissions = () => {
                 <Mail className="w-6 h-6 text-cream" />
               </div>
               <h3 className="font-serif text-lg text-navy font-medium mb-2">Email Us</h3>
-              <a href="mailto:info@firstresponderpsych.com" className="text-accent hover:underline text-sm">
-                info@firstresponderpsych.com
+              <a href="mailto:info@ultimatewellnessprogram.com" className="text-accent hover:underline text-sm">
+                info@ultimatewellnessprogram.com
               </a>
             </div>
             <div className="bg-card p-6 rounded-lg shadow-md text-center">
@@ -114,7 +129,7 @@ const Admissions = () => {
       </section>
       
       {/* What to Expect */}
-      <section className="py-16 bg-cream">
+      <section className="py-16 bg-cream-dark">
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="section-title text-center mb-8">What to Expect</h2>
           <div className="bg-card p-8 rounded-lg shadow-md">

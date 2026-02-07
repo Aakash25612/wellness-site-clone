@@ -14,19 +14,19 @@ const faqs = [
     questions: [
       {
         q: "What is the Intensive Outpatient Program (IOP)?",
-        a: "Our IOP is a comprehensive 12-week program designed specifically for first responders and trauma survivors. It combines evidence-based trauma therapy with holistic wellness services, including individual therapy, group sessions, physical training, yoga, nutrition coaching, and more. The program is intensive but flexible, allowing you to maintain your daily responsibilities while focusing on healing."
+        a: "Our IOP is a licensed, structured treatment program designed specifically for first responders and trauma survivors. This is not a retreat or coaching program—it is real clinical treatment combining evidence-based trauma therapy with holistic wellness services. The program includes individual therapy, group therapy led by police and public safety psychologists, psychiatric support, physical training, yoga, nutrition coaching, and more. Treatment is intensive but flexible, allowing you to maintain your daily responsibilities while focusing on recovery."
       },
       {
         q: "Who is this program for?",
-        a: "Our program is designed for first responders (police officers, firefighters, EMTs, dispatchers), military veterans, and their families. It's ideal for those experiencing PTSD, burnout, chronic stress, depression, anxiety, or anyone seeking comprehensive trauma recovery support."
+        a: "Our program is designed for first responders (police officers, firefighters, EMTs, dispatchers, corrections officers), military veterans, and their families. It's ideal for those experiencing PTSD, burnout, chronic stress, depression, anxiety, or anyone seeking comprehensive trauma recovery support from licensed professionals who understand first responder culture."
       },
       {
         q: "How long does the program last?",
-        a: "The core program runs for 12 weeks, typically 3-5 days per week, 4-6 hours per day. However, we personalize the schedule based on your needs, work schedule, and healing progress. Some participants may benefit from extended support or step-down care."
+        a: "The core treatment program runs for 12 weeks, typically 3-5 days per week, 4-6 hours per day. However, we personalize the schedule based on your clinical needs, work schedule, and treatment progress. Some participants may benefit from extended treatment or aftercare coordination."
       },
       {
-        q: "Is this group therapy?",
-        a: "Our program includes both individual and group therapy. While group sessions provide valuable peer support and connection, you'll also receive dedicated one-on-one therapy tailored to your specific needs and trauma history."
+        q: "Is this only group therapy?",
+        a: "No, this is not only group therapy. Our program includes both individual and group therapy. While group sessions provide valuable peer support and connection, you'll also receive dedicated one-on-one therapy with a licensed clinician tailored to your specific needs and trauma history. All clinical treatment is provided by licensed mental health professionals."
       },
     ]
   },
@@ -52,7 +52,7 @@ const faqs = [
     questions: [
       {
         q: "How do I get started?",
-        a: "Simply fill out our contact form or call us at 888-797-4268. We'll schedule a confidential intake assessment where we learn about your history, needs, and goals. From there, we'll create a personalized treatment plan and help you begin your healing journey."
+        a: "Simply fill out our contact form or call us at 888-797-4268. We'll schedule a confidential intake assessment where we learn about your history, needs, and goals. From there, we'll create a personalized treatment plan and help you begin your recovery."
       },
       {
         q: "Is everything confidential?",
@@ -64,7 +64,7 @@ const faqs = [
       },
       {
         q: "Do you offer virtual/telehealth options?",
-        a: "Yes, we offer telehealth options for certain services and can create hybrid treatment plans. However, many of our wellness modalities (physical training, yoga, partner studio experiences) require in-person participation for maximum benefit."
+        a: "Yes, we offer telehealth options for certain services and can create hybrid treatment plans. However, many of our wellness modalities (physical training, yoga, experiential therapy) require in-person participation for maximum benefit."
       },
     ]
   },
@@ -73,15 +73,19 @@ const faqs = [
     questions: [
       {
         q: "What makes your program different from traditional therapy?",
-        a: "Our program goes beyond talk therapy to address trauma on every level—mental, physical, emotional, and spiritual. We combine evidence-based therapies like EMDR and CBT with somatic practices, physical fitness, nutrition, peer support from retired first responders, and alternative wellness experiences. It's whole-person healing."
+        a: "Our program goes beyond talk therapy to address trauma on every level—mental, physical, emotional, and spiritual. This is licensed clinical treatment combining evidence-based therapies like EMDR and CBT with somatic practices, physical fitness, nutrition, peer support from retired first responders, and experiential therapy. It's whole-person treatment from professionals who understand first responder culture."
       },
       {
         q: "Will I be treated by people who understand first responders?",
-        a: "Yes. Our entire team is trained in first responder culture and many are retired police officers, firefighters, and military veterans themselves. We understand the unique stressors, culture, and challenges you face."
+        a: "Yes. Our entire clinical team is trained in first responder culture and many are retired police officers, firefighters, and military veterans themselves. All clinical treatment is provided by licensed mental health professionals with specialized training in police and public safety psychology. We understand the unique stressors, culture, and challenges you face."
       },
       {
         q: "What if I'm not ready to talk about my trauma?",
-        a: "That's okay. Healing happens at your pace. We have multiple therapeutic approaches, and not all require immediately discussing traumatic events. We'll meet you where you are and build trust together."
+        a: "That's okay. Treatment happens at your pace. We have multiple therapeutic approaches, and not all require immediately discussing traumatic events. We'll meet you where you are and build trust together."
+      },
+      {
+        q: "What if I need a higher level of care?",
+        a: "If a higher level of care such as detox or residential treatment is clinically indicated, our admissions team will assist with assessment, referral, and coordination to ensure safety and continuity of care."
       },
     ]
   },
@@ -100,7 +104,7 @@ const FAQ = () => {
             Frequently Asked Questions
           </h1>
           <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
-            Find answers to common questions about our program, insurance, and how to get started.
+            Find answers to common questions about our Intensive Outpatient Program, insurance, and how to get started.
           </p>
         </div>
       </section>

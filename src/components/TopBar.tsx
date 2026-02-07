@@ -1,4 +1,5 @@
 import { Instagram, Linkedin } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const TopBar = () => {
   return (
@@ -7,15 +8,15 @@ const TopBar = () => {
         <span className="text-cream text-sm font-medium tracking-wide">
           National Suicide Hotline - DIAL 988
         </span>
-        <a
-          href="#contact"
+        <Link
+          to="/admissions"
           className="bg-transparent border border-cream text-cream px-4 py-1.5 text-xs font-semibold uppercase tracking-wider hover:bg-cream hover:text-navy transition-all duration-300"
         >
           GET HELP NOW
-        </a>
+        </Link>
         <div className="flex items-center gap-3">
           <a
-            href="https://www.instagram.com/first_responder_psych_services/"
+            href="https://www.instagram.com/ultimatewellnessprogram/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-cream hover:text-accent transition-colors"
@@ -23,7 +24,7 @@ const TopBar = () => {
             <Instagram size={20} />
           </a>
           <a
-            href="https://www.linkedin.com/company/first-responder-psychological-services/"
+            href="https://www.linkedin.com/company/ultimate-wellness-program/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-cream hover:text-accent transition-colors"

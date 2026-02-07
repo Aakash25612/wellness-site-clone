@@ -1,5 +1,4 @@
 import { Instagram, Linkedin } from "lucide-react";
-import Logo from "./Logo";
 
 const Footer = () => {
   return (
@@ -24,17 +23,17 @@ const Footer = () => {
             </div>
             <div className="flex flex-col">
               <span className="font-serif text-base font-bold text-cream leading-tight tracking-wide">
-                FIRST RESPONDER
+                THE ULTIMATE
               </span>
-              <span className="text-[9px] text-cream/70 uppercase tracking-widest">
-                Psychological Services
+              <span className="font-serif text-base font-bold text-cream leading-tight tracking-wide">
+                WELLNESS PROGRAM
               </span>
             </div>
           </div>
           
           <div className="flex items-center gap-4">
             <a
-              href="https://www.instagram.com/first_responder_psych_services/"
+              href="https://www.instagram.com/ultimatewellnessprogram/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-cream hover:text-accent transition-colors"
@@ -42,7 +41,7 @@ const Footer = () => {
               <Instagram size={24} />
             </a>
             <a
-              href="https://www.linkedin.com/company/first-responder-psychological-services/"
+              href="https://www.linkedin.com/company/ultimate-wellness-program/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-cream hover:text-accent transition-colors"
@@ -54,7 +53,7 @@ const Footer = () => {
         
         <div className="mt-8 pt-8 border-t border-cream/20 text-center">
           <p className="text-cream/60 text-sm">
-            © {new Date().getFullYear()} First Responder Psychological Services. All rights reserved.
+            © 2026 The Ultimate Wellness Program. All rights reserved.
           </p>
         </div>
       </div>

@@ -6,19 +6,20 @@ const phases = [
     title: "Foundations",
     items: [
       "CBT & core coping skills",
-      "Nutrition and wellness support",
-      "Sauna/Cold plunge/Float therapy",
-      "Physical training"
+      "Nutrition and wellness assessment",
+      "Treatment planning",
+      "Physical conditioning"
     ]
   },
   {
     weeks: "Weeks 4-6",
     title: "Deepening Work",
     items: [
-      "Trauma-focused therapy",
+      "Trauma-focused therapy (EMDR)",
       "Biofeedback",
       "Mindfulness practices",
-      "Anger management strategies"
+      "Anger management strategies",
+      "Couples and family sessions when clinically appropriate"
     ]
   },
   {
@@ -27,7 +28,7 @@ const phases = [
     items: [
       "Relapse prevention strategies",
       "Equine therapy",
-      "Relationship skills",
+      "Relationship repair and communication skills",
       "Coping with bureaucratic stress/administrative betrayal"
     ]
   },
@@ -35,9 +36,9 @@ const phases = [
     weeks: "Week 10-12",
     title: "Integration",
     items: [
-      "Aftercare planning",
+      "Aftercare coordination",
       "Spiritual support",
-      "Long-term wellness maintenance"
+      "Long-term treatment planning"
     ]
   }
 ];
@@ -56,13 +57,13 @@ const ProgramTimeline = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="font-serif text-4xl md:text-5xl text-cream font-medium mb-4">
-              Personalized Healing for Mind, Body, and Spirit
+              Structured Treatment for Mind, Body, and Spirit
             </h2>
             <h3 className="font-serif text-2xl text-cream/90 mb-6">
               Why Choose Our Program?
             </h3>
             <p className="text-cream/80 text-lg max-w-3xl mx-auto">
-              As your needs evolve, your schedule can include additional modalities like equine therapy, spiritual support, or sensory-based experiences.
+              As your treatment progresses, your clinical focus evolves to include additional modalities like equine therapy, couples sessions, and experiential services—all coordinated within your overall care plan.
             </p>
           </div>
           
@@ -97,7 +98,7 @@ const ProgramTimeline = () => {
               Why Choose Our IOP?
             </h3>
             <p className="text-cream/80 text-lg max-w-3xl mx-auto">
-              This program isn't just therapy—it's a full-spectrum healing experience created for those who give everything and need a safe place to rebuild. You'll leave each session more grounded, energized, and connected to your purpose. This is about more than coping—it's about recovering, rebuilding, and thriving.
+              This program isn't just therapy—it's a structured treatment experience created for those who give everything and need real clinical care to rebuild. You'll leave each session more grounded, regulated, and connected to your recovery. This is about more than coping—it's about treatment, recovery, and thriving.
             </p>
           </div>
         </div>

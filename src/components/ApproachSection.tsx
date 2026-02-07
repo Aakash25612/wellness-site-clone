@@ -1,14 +1,14 @@
 import { Brain, Dumbbell, Heart, Smartphone, Moon, Users, Apple, BookOpen } from "lucide-react";
 
 const pillars = [
-  { icon: Brain, title: "Mental Health", subtitle: "Support" },
-  { icon: Dumbbell, title: "Fitness and", subtitle: "Functional Movement" },
-  { icon: Heart, title: "Physical Health and", subtitle: "Mental Care" },
-  { icon: Smartphone, title: "Technology and", subtitle: "Telehealth Access" },
-  { icon: Moon, title: "Sleep and", subtitle: "Recovery" },
-  { icon: Users, title: "Family and", subtitle: "Community Support" },
-  { icon: Apple, title: "Nutrition and", subtitle: "Lifestyle Education" },
-  { icon: BookOpen, title: "Education and", subtitle: "Cultural Change" },
+  { icon: Brain, title: "Clinical", subtitle: "Treatment" },
+  { icon: Dumbbell, title: "Physical", subtitle: "Conditioning" },
+  { icon: Heart, title: "Psychiatric", subtitle: "Support" },
+  { icon: Smartphone, title: "Telehealth", subtitle: "Options" },
+  { icon: Moon, title: "Sleep &", subtitle: "Recovery" },
+  { icon: Users, title: "Family &", subtitle: "Couples Support" },
+  { icon: Apple, title: "Nutrition &", subtitle: "Wellness" },
+  { icon: BookOpen, title: "Aftercare", subtitle: "Coordination" },
 ];
 
 const ApproachSection = () => {
@@ -16,17 +16,17 @@ const ApproachSection = () => {
     <section className="py-16 md:py-24 bg-cream">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 max-w-5xl mx-auto">
-          <h2 className="section-title mb-6">Our Approach</h2>
+          <h2 className="section-title mb-6">Our Treatment Approach</h2>
           <p className="text-foreground/80 text-lg leading-relaxed mb-8">
-            At Help for Fire and Help for Police, our mission is rooted in the belief that those who protect us deserve protection themselves. Through the Protect Wellness program—developed by CCFM—we address the growing crisis of unacknowledged trauma and health decline among first responders. Firefighters and law enforcement officers face relentless physical and emotional demands, leaving them at significantly higher risk for PTSD, depression, anxiety, sleep disorders, cancer, and heart disease.
+            The Ultimate Wellness Program provides licensed, intensive outpatient treatment for first responders experiencing PTSD, trauma, burnout, depression, anxiety, and stress-related conditions. We understand the unique demands faced by police officers, firefighters, EMTs, dispatchers, and corrections officers—and we provide structured clinical care designed specifically for those who serve.
           </p>
           
           <h3 className="font-serif text-2xl md:text-3xl text-navy font-medium mb-6">
-            Protecting Those Who Protect Us — A Whole-Person Wellness Solution for Firefighters and Police.
+            Structured Clinical Care for Those Who Protect Our Communities
           </h3>
           
           <p className="text-foreground/80 text-lg leading-relaxed">
-            Our approach is focused, compassionate, and evidence-based: providing vital education, modern tools, and continuous support to empower the health, resilience, and long-term wellbeing of our nation's frontline heroes
+            Our approach integrates evidence-based trauma therapy, psychiatric support, and coordinated wellness services within a treatment program that is clinically focused, culturally competent, and designed for lasting recovery.
           </p>
         </div>
         

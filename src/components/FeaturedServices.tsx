@@ -4,21 +4,21 @@ const FeaturedServices = () => {
       <div className="container mx-auto px-4">
         <div className="text-center max-w-4xl mx-auto">
           <h2 className="font-serif text-2xl md:text-3xl text-cream font-medium mb-8">
-            Featured Services
+            Licensed Treatment for First Responders
           </h2>
           
           <div className="space-y-6 text-cream/90 text-lg leading-relaxed">
             <p>
-              Our approach emphasizes preventative wellness—helping individuals build resilience, manage stress proactively, and address challenges before they escalate into more serious mental health concerns.
+              Our Intensive Outpatient Program provides structured, clinically supervised treatment that addresses trauma, PTSD, burnout, and stress-related conditions in first responders.
             </p>
             <p>
-              We offer a full spectrum of wellness services, from psychological assessments and trauma-informed therapy to peer support training, wellness boot camps, and couples workshops.
+              All clinical care is delivered by licensed mental health professionals with specialized training in police and public safety psychology. We understand first responder culture and the unique challenges you face.
             </p>
             <p>
-              By integrating physical, emotional, and psychological care, we promote lasting well-being for those who serve our communities.
+              Treatment integrates evidence-based therapies including EMDR, CBT, individual therapy, and group therapy—combined with psychiatric support, biofeedback, yoga, meditation, nutritional counseling, and physical training.
             </p>
             <p className="font-medium text-cream">
-              Our mission is to protect and strengthen the mental health of first responders through compassionate, expert-driven, and holistic support.
+              This is real treatment. Structured. Clinical. Culturally competent. Designed for those who protect our communities.
             </p>
           </div>
         </div>

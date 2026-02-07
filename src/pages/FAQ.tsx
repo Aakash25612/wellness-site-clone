@@ -7,6 +7,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import meditationHero from "@/assets/meditation-hero.jpg";
 
 const faqs = [
   {
@@ -97,13 +98,18 @@ const FAQ = () => {
       <TopBar />
       <Navigation />
       
-      {/* Hero Banner */}
-      <section className="bg-navy py-16 md:py-24">
-        <div className="container mx-auto px-4 text-center">
+      {/* Hero Banner with Image */}
+      <section className="relative min-h-[350px] md:min-h-[400px]">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${meditationHero})` }}
+        />
+        <div className="absolute inset-0 bg-navy/70" />
+        <div className="relative container mx-auto px-4 py-20 md:py-28 text-center">
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-medium mb-6">
             Frequently Asked Questions
           </h1>
-          <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
+          <p className="text-cream/90 text-lg md:text-xl max-w-3xl mx-auto">
             Find answers to common questions about our Intensive Outpatient Program, insurance, and how to get started.
           </p>
         </div>

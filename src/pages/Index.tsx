@@ -8,6 +8,37 @@ import StatisticsSection from "@/components/StatisticsSection";
 import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import treatmentRoom from "@/assets/treatment-room.jpg";
+import groupYoga from "@/assets/group-yoga.jpg";
+import equineTherapy from "@/assets/equine-therapy.jpg";
+import fitnessTraining from "@/assets/fitness-training.jpg";
+
+const quickLinks = [
+  {
+    to: "/our-team",
+    title: "Our Team",
+    description: "Licensed clinicians and wellness specialists",
+    image: treatmentRoom
+  },
+  {
+    to: "/program-structure",
+    title: "Program Structure",
+    description: "12-week intensive outpatient treatment",
+    image: groupYoga
+  },
+  {
+    to: "/treatment-approach",
+    title: "Treatment Approach",
+    description: "Evidence-based clinical care",
+    image: equineTherapy
+  },
+  {
+    to: "/admissions",
+    title: "Admissions",
+    description: "Start your treatment today",
+    image: fitnessTraining
+  },
+];
 
 const Index = () => {
   return (
@@ -18,47 +49,32 @@ const Index = () => {
       <FeaturedServices />
       <ProgramIntro />
       
-      {/* Quick Links Section */}
+      {/* Quick Links Section with Images */}
       <section className="py-16 bg-cream-dark">
         <div className="container mx-auto px-4">
           <h2 className="section-title text-center mb-12">Explore Our Program</h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
-            <Link to="/our-team" className="group">
-              <div className="bg-card p-6 rounded-lg shadow-md hover:shadow-lg transition-all hover:-translate-y-1">
-                <h3 className="font-serif text-xl text-navy font-medium mb-2">Our Team</h3>
-                <p className="text-foreground/70 text-sm mb-4">Licensed clinicians and wellness specialists</p>
-                <span className="text-accent flex items-center gap-2 text-sm font-medium group-hover:gap-3 transition-all">
-                  Learn more <ArrowRight size={16} />
-                </span>
-              </div>
-            </Link>
-            <Link to="/program-structure" className="group">
-              <div className="bg-card p-6 rounded-lg shadow-md hover:shadow-lg transition-all hover:-translate-y-1">
-                <h3 className="font-serif text-xl text-navy font-medium mb-2">Program Structure</h3>
-                <p className="text-foreground/70 text-sm mb-4">12-week intensive outpatient treatment</p>
-                <span className="text-accent flex items-center gap-2 text-sm font-medium group-hover:gap-3 transition-all">
-                  Learn more <ArrowRight size={16} />
-                </span>
-              </div>
-            </Link>
-            <Link to="/treatment-approach" className="group">
-              <div className="bg-card p-6 rounded-lg shadow-md hover:shadow-lg transition-all hover:-translate-y-1">
-                <h3 className="font-serif text-xl text-navy font-medium mb-2">Treatment Approach</h3>
-                <p className="text-foreground/70 text-sm mb-4">Evidence-based clinical care</p>
-                <span className="text-accent flex items-center gap-2 text-sm font-medium group-hover:gap-3 transition-all">
-                  Learn more <ArrowRight size={16} />
-                </span>
-              </div>
-            </Link>
-            <Link to="/admissions" className="group">
-              <div className="bg-card p-6 rounded-lg shadow-md hover:shadow-lg transition-all hover:-translate-y-1">
-                <h3 className="font-serif text-xl text-navy font-medium mb-2">Admissions</h3>
-                <p className="text-foreground/70 text-sm mb-4">Start your treatment today</p>
-                <span className="text-accent flex items-center gap-2 text-sm font-medium group-hover:gap-3 transition-all">
-                  Learn more <ArrowRight size={16} />
-                </span>
-              </div>
-            </Link>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+            {quickLinks.map((link, index) => (
+              <Link key={index} to={link.to} className="group">
+                <div className="bg-card rounded-lg shadow-md hover:shadow-xl transition-all hover:-translate-y-1 overflow-hidden">
+                  <div className="relative h-40 overflow-hidden">
+                    <img 
+                      src={link.image} 
+                      alt={link.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />
+                  </div>
+                  <div className="p-5">
+                    <h3 className="font-serif text-xl text-navy font-medium mb-2">{link.title}</h3>
+                    <p className="text-foreground/70 text-sm mb-3">{link.description}</p>
+                    <span className="text-accent flex items-center gap-2 text-sm font-medium group-hover:gap-3 transition-all">
+                      Learn more <ArrowRight size={16} />
+                    </span>
+                  </div>
+                </div>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

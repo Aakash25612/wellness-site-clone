@@ -2,6 +2,7 @@ import TopBar from "@/components/TopBar";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { DollarSign, Salad, Heart, Brain, Users, Dumbbell } from "lucide-react";
+import treatmentRoom from "@/assets/treatment-room.jpg";
 
 // Leadership
 const leadership = {
@@ -201,13 +202,18 @@ const OurTeam = () => {
       <TopBar />
       <Navigation />
       
-      {/* Hero Banner */}
-      <section className="bg-navy py-16 md:py-24">
-        <div className="container mx-auto px-4 text-center">
+      {/* Hero Banner with Image */}
+      <section className="relative min-h-[400px] md:min-h-[500px]">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${treatmentRoom})` }}
+        />
+        <div className="absolute inset-0 bg-navy/75" />
+        <div className="relative container mx-auto px-4 py-24 md:py-32 text-center">
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-medium mb-6">
             Our Team
           </h1>
-          <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
+          <p className="text-cream/90 text-lg md:text-xl max-w-3xl mx-auto">
             A dedicated team of licensed professionals and experienced specialists committed to first responder treatment and recovery
           </p>
         </div>

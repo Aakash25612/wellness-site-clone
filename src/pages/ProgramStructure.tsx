@@ -3,6 +3,8 @@ import Navigation from "@/components/Navigation";
 import ProgramTimeline from "@/components/ProgramTimeline";
 import Footer from "@/components/Footer";
 import { Check } from "lucide-react";
+import healingPath from "@/assets/healing-path.jpg";
+import treatmentRoom from "@/assets/treatment-room.jpg";
 
 const weeklySchedule = [
   { day: "Monday", activities: ["Individual Therapy", "Personal Training", "Nutritional Counseling"] },
@@ -18,13 +20,18 @@ const ProgramStructure = () => {
       <TopBar />
       <Navigation />
       
-      {/* Hero Banner */}
-      <section className="bg-navy py-16 md:py-24">
-        <div className="container mx-auto px-4 text-center">
+      {/* Hero Banner with Image */}
+      <section className="relative min-h-[400px] md:min-h-[500px]">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${healingPath})` }}
+        />
+        <div className="absolute inset-0 bg-navy/70" />
+        <div className="relative container mx-auto px-4 py-24 md:py-32 text-center">
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-medium mb-6">
             Program Structure
           </h1>
-          <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
+          <p className="text-cream/90 text-lg md:text-xl max-w-3xl mx-auto">
             A 12-week structured treatment program designed specifically for first responders and trauma survivors.
           </p>
         </div>
@@ -62,6 +69,23 @@ const ProgramStructure = () => {
               <h3 className="font-serif text-xl text-navy font-medium mb-2">Hours/Day</h3>
               <p className="text-foreground/70">Intensive but balanced daily sessions</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Facility Image Section */}
+      <section className="py-0">
+        <div className="relative h-[300px] md:h-[400px]">
+          <img 
+            src={treatmentRoom} 
+            alt="Our treatment facility" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />
+          <div className="absolute bottom-0 left-0 right-0 p-8 text-center">
+            <p className="text-cream text-lg md:text-xl font-serif max-w-2xl mx-auto">
+              A comfortable, professional environment designed for healing
+            </p>
           </div>
         </div>
       </section>

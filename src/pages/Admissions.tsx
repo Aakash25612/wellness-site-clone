@@ -3,6 +3,8 @@ import Navigation from "@/components/Navigation";
 import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import welcomeReception from "@/assets/welcome-reception.jpg";
+import facilityExterior from "@/assets/facility-exterior.jpg";
 
 const steps = [
   {
@@ -38,13 +40,18 @@ const Admissions = () => {
       <TopBar />
       <Navigation />
       
-      {/* Hero Banner */}
-      <section className="bg-navy py-16 md:py-24">
-        <div className="container mx-auto px-4 text-center">
+      {/* Hero Banner with Image */}
+      <section className="relative min-h-[400px] md:min-h-[500px]">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${welcomeReception})` }}
+        />
+        <div className="absolute inset-0 bg-navy/70" />
+        <div className="relative container mx-auto px-4 py-24 md:py-32 text-center">
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-medium mb-6">
             Start Your Treatment
           </h1>
-          <p className="text-cream/80 text-lg md:text-xl max-w-3xl mx-auto">
+          <p className="text-cream/90 text-lg md:text-xl max-w-3xl mx-auto">
             Take the first step toward recovery. Our compassionate team is here to guide you through the admissions process.
           </p>
         </div>
@@ -68,6 +75,23 @@ const Admissions = () => {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Facility Image */}
+      <section className="py-0">
+        <div className="relative h-[300px] md:h-[400px]">
+          <img 
+            src={facilityExterior} 
+            alt="Our clinical facility" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />
+          <div className="absolute bottom-0 left-0 right-0 p-8 text-center">
+            <p className="text-cream text-lg md:text-xl font-serif max-w-2xl mx-auto">
+              A welcoming environment for your healing journey
+            </p>
           </div>
         </div>
       </section>

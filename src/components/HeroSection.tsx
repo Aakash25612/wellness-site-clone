@@ -20,7 +20,7 @@ const HeroSection = () => {
           </h1>
           
           <p className="text-lg md:text-xl text-foreground/80 mb-4">
-            <strong>The Ultimate Wellness Program</strong> is a licensed Intensive Outpatient Program (IOP) designed specifically for police, fire, EMS, dispatch, corrections, and other public safety professionals.
+            <strong>The Ultimate Wellness Program</strong> is a licensed Intensive Outpatient Program (IOP) designed specifically for police, fire, EMS, dispatch, corrections, and other public safety professionals. This is a hybrid program and can be done entirely online.
           </p>
           
           <p className="text-foreground/70 mb-8">

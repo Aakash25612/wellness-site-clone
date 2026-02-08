@@ -43,7 +43,7 @@ const TreatmentApproach = () => {
                 Healing from trauma requires more than talking about what happened. It requires structured, evidence-based treatment that addresses the nervous system, the body, and the realities of first responder culture.
               </p>
               <p>
-                <strong>The Ultimate Wellness Program</strong> is a licensed Intensive Outpatient Program designed specifically for police, fire, EMS, dispatch, corrections, and other public safety professionals.
+                <strong>The Ultimate Wellness Program</strong> is a licensed Intensive Outpatient Program designed specifically for police, fire, EMS, dispatch, corrections, and other public safety professionals. This is a hybrid program and can be done entirely online.
               </p>
               <p className="bg-navy/5 border-l-4 border-accent p-6 rounded-r-lg">
                 <strong>All clinical care is provided by licensed mental health professionals with specialized training in police and public safety psychology.</strong>

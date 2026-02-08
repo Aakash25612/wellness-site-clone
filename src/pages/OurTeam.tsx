@@ -3,6 +3,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { DollarSign, Salad, Heart, Brain, Users, Dumbbell } from "lucide-react";
 import treatmentRoom from "@/assets/treatment-room.jpg";
+import ginaGallivan from "@/assets/gina-gallivan.jpg";
+import alanCortes from "@/assets/alan-cortes.jpg";
 
 // Leadership
 const leadership = {
@@ -11,7 +13,8 @@ const leadership = {
     {
       name: "Gina Gallivan, Ph.D., ABPP",
       role: "Founder & Program Architect",
-      bio: "Dr. Gina Gallivan is a Licensed and Board-Certified Police and Public Safety Psychologist. With more than 20 years of experience serving over 100 police and public safety agencies, authoring seven books on first responder psychology and resilience, and leading responses to some of the most significant critical incidents in U.S. history, she is a nationally recognized authority in trauma, peer support, and officer wellness. Her leadership includes senior roles within the International Association of Chiefs of Police, authorship of national guidelines, and the creation of Southern California's Regional Peer Support Program."
+      bio: "Dr. Gina Gallivan is a Licensed and Board-Certified Police and Public Safety Psychologist. With more than 20 years of experience serving over 100 police and public safety agencies, authoring seven books on first responder psychology and resilience, and leading responses to some of the most significant critical incidents in U.S. history, she is a nationally recognized authority in trauma, peer support, and officer wellness. Her leadership includes senior roles within the International Association of Chiefs of Police, authorship of national guidelines, and the creation of Southern California's Regional Peer Support Program.",
+      image: ginaGallivan
     }
   ]
 };
@@ -40,9 +43,9 @@ const clinicalTeamSection = {
           bio: "Joe is a board-certified Physician Assistant with extensive experience in psychiatry, addiction medicine, and trauma-informed care, including work in residential, inpatient, and correctional treatment settings. A retired U.S. Army Special Forces medic and former Battalion Medical Officer, he brings deep operational, medical, and leadership expertise to the care of first responders, veterans, and high-risk populations. His clinical approach integrates psychopharmacology, addiction treatment, and lifestyle medicine within a collaborative, whole-person model of care."
         },
         {
-          name: "Debbie",
-          role: "Nurse",
-          bio: "Information coming soon."
+          name: "Debra Bennett, PMHNP",
+          role: "Psychiatric Mental Health Nurse Practitioner",
+          bio: "Debra Bennett is a board-certified Psychiatric Mental Health Nurse Practitioner with over 20 years of experience treating complex mental health and substance use disorders. She specializes in integrative, evidence-based psychiatric care for trauma, PTSD, mood disorders, and addiction, helping first responders achieve stability and long-term recovery."
         }
       ]
     },
@@ -82,7 +85,8 @@ const clinicalTeamSection = {
         {
           name: "Alan Cortes, LMFT",
           role: "Trauma and Addiction Counselor",
-          bio: "Information coming soon."
+          bio: "Alan works with individuals facing substance use and co-occurring mental health challenges, with a focus on stability, accountability, and long-term recovery. His approach is direct, structured, and grounded in evidence-based treatment, integrating CBT, DBT, Narrative Therapy, and EMDR to support sustainable change.",
+          image: alanCortes
         }
       ]
     },
@@ -156,13 +160,21 @@ const peerSupportWellnessTeam = {
   ]
 };
 
-const TeamMemberCard = ({ name, role, bio }: { name: string; role: string; bio: string }) => (
+const TeamMemberCard = ({ name, role, bio, image }: { name: string; role: string; bio: string; image?: string }) => (
   <div className="bg-card rounded-lg p-6 shadow-md hover:shadow-lg transition-all border border-border">
-    <div className="w-20 h-20 mx-auto mb-4 bg-navy rounded-full flex items-center justify-center">
-      <span className="font-serif text-xl text-cream font-medium">
-        {name.split(" ").map(n => n[0]).join("").slice(0, 2)}
-      </span>
-    </div>
+    {image ? (
+      <img 
+        src={image} 
+        alt={name} 
+        className="w-20 h-20 mx-auto mb-4 rounded-full object-cover"
+      />
+    ) : (
+      <div className="w-20 h-20 mx-auto mb-4 bg-navy rounded-full flex items-center justify-center">
+        <span className="font-serif text-xl text-cream font-medium">
+          {name.split(" ").map(n => n[0]).join("").slice(0, 2)}
+        </span>
+      </div>
+    )}
     <h3 className="font-serif text-navy font-medium text-xl mb-1 text-center">
       {name}
     </h3>
@@ -175,14 +187,22 @@ const TeamMemberCard = ({ name, role, bio }: { name: string; role: string; bio: 
   </div>
 );
 
-const LeaderCard = ({ name, role, bio }: { name: string; role: string; bio: string }) => (
+const LeaderCard = ({ name, role, bio, image }: { name: string; role: string; bio: string; image?: string }) => (
   <div className="bg-card rounded-lg p-8 shadow-lg border border-accent/20 max-w-4xl mx-auto">
     <div className="flex flex-col md:flex-row items-center md:items-start gap-6">
-      <div className="w-32 h-32 bg-navy rounded-full flex items-center justify-center flex-shrink-0">
-        <span className="font-serif text-3xl text-cream font-medium">
-          {name.split(" ").map(n => n[0]).join("").slice(0, 2)}
-        </span>
-      </div>
+      {image ? (
+        <img 
+          src={image} 
+          alt={name} 
+          className="w-32 h-32 rounded-full object-cover flex-shrink-0"
+        />
+      ) : (
+        <div className="w-32 h-32 bg-navy rounded-full flex items-center justify-center flex-shrink-0">
+          <span className="font-serif text-3xl text-cream font-medium">
+            {name.split(" ").map(n => n[0]).join("").slice(0, 2)}
+          </span>
+        </div>
+      )}
       <div className="text-center md:text-left">
         <p className="text-accent font-medium mb-1">{role}</p>
         <h3 className="font-serif text-navy font-medium text-2xl mb-4">

@@ -1,34 +1,17 @@
 import { Instagram, Linkedin } from "lucide-react";
+import logoImage from "@/assets/uwp-logo.png";
 
 const Footer = () => {
   return (
     <footer className="bg-navy py-12">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-          <div className="flex items-center gap-3">
-            {/* Shield Logo - Light version */}
-            <div className="relative w-10 h-12">
-              <svg viewBox="0 0 48 56" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-                <path
-                  d="M24 2L4 10V26C4 40 24 54 24 54C24 54 44 40 44 26V10L24 2Z"
-                  fill="hsl(35, 33%, 95%)"
-                  stroke="hsl(35, 33%, 95%)"
-                  strokeWidth="2"
-                />
-                <path
-                  d="M19 18H29V24H35V34H29V40H19V34H13V24H19V18Z"
-                  fill="#C53030"
-                />
-              </svg>
-            </div>
-            <div className="flex flex-col">
-              <span className="font-serif text-base font-bold text-cream leading-tight tracking-wide">
-                THE ULTIMATE
-              </span>
-              <span className="font-serif text-base font-bold text-cream leading-tight tracking-wide">
-                WELLNESS PROGRAM
-              </span>
-            </div>
+          <div className="flex items-center">
+            <img 
+              src={logoImage} 
+              alt="The Ultimate Wellness Program" 
+              className="h-14 md:h-16 w-auto"
+            />
           </div>
           
           <div className="flex items-center gap-4">

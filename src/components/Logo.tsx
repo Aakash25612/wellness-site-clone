@@ -1,12 +1,16 @@
 import logoImage from "@/assets/uwp-logo.png";
 
-const Logo = () => {
+interface LogoProps {
+  className?: string;
+}
+
+const Logo = ({ className = "h-16 md:h-20" }: LogoProps) => {
   return (
     <div className="flex items-center">
       <img 
         src={logoImage} 
         alt="The Ultimate Wellness Program" 
-        className="h-12 md:h-14 w-auto"
+        className={`${className} w-auto`}
       />
     </div>
   );

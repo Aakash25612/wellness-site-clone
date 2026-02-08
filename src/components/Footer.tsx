@@ -6,11 +6,11 @@ const Footer = () => {
     <footer className="bg-navy py-12">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-          <div className="flex items-center">
+          <div className="flex items-center overflow-hidden w-12 md:w-14">
             <img 
               src={logoImage} 
               alt="The Ultimate Wellness Program" 
-              className="h-14 md:h-16 w-auto"
+              className="h-14 md:h-16 w-auto max-w-none"
             />
           </div>
           

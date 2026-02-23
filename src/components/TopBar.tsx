@@ -16,7 +16,7 @@ const TopBar = () => {
         </Link>
         <div className="flex items-center gap-3">
           <a
-            href="https://www.instagram.com/ultimatewellnessprogram/"
+            href="https://www.instagram.com/first_responder_psych_services?igsh=MWd1OGppaXpjdDNpeQ=="
             target="_blank"
             rel="noopener noreferrer"
             className="text-cream hover:text-accent transition-colors"

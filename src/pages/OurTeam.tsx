@@ -3,7 +3,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { DollarSign, Salad, Heart, Brain, Users, Dumbbell } from "lucide-react";
 import treatmentRoom from "@/assets/treatment-room.jpg";
-import ginaGallivan from "@/assets/gina-gallivan.jpg";
+import ginaGallivanPhoto from "@/assets/gina-gallivan-photo.jpg";
+import debraBennettPhoto from "@/assets/gina-gallivan.jpg";
 import alanCortes from "@/assets/alan-cortes.jpg";
 
 // Leadership
@@ -14,7 +15,7 @@ const leadership = {
       name: "Gina Gallivan, Ph.D., ABPP",
       role: "Founder & Program Architect",
       bio: "Dr. Gina Gallivan is a Licensed and Board-Certified Police and Public Safety Psychologist. With more than 20 years of experience serving over 100 police and public safety agencies, authoring seven books on first responder psychology and resilience, and leading responses to some of the most significant critical incidents in U.S. history, she is a nationally recognized authority in trauma, peer support, and officer wellness. Her leadership includes senior roles within the International Association of Chiefs of Police, authorship of national guidelines, and the creation of Southern California's Regional Peer Support Program.",
-      // image removed - was incorrectly assigned
+      image: ginaGallivanPhoto
     }
   ]
 };
@@ -45,7 +46,8 @@ const clinicalTeamSection = {
         {
           name: "Debra Bennett, PMHNP",
           role: "Psychiatric Mental Health Nurse Practitioner",
-          bio: "Debra Bennett is a board-certified Psychiatric Mental Health Nurse Practitioner with over 20 years of experience treating complex mental health and substance use disorders. She specializes in integrative, evidence-based psychiatric care for trauma, PTSD, mood disorders, and addiction, helping first responders achieve stability and long-term recovery."
+          bio: "Debra Bennett is a board-certified Psychiatric Mental Health Nurse Practitioner with over 20 years of experience treating complex mental health and substance use disorders. She specializes in integrative, evidence-based psychiatric care for trauma, PTSD, mood disorders, and addiction, helping first responders achieve stability and long-term recovery.",
+          image: debraBennettPhoto
         }
       ]
     },

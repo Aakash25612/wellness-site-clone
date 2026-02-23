@@ -14,7 +14,7 @@ const leadership = {
       name: "Gina Gallivan, Ph.D., ABPP",
       role: "Founder & Program Architect",
       bio: "Dr. Gina Gallivan is a Licensed and Board-Certified Police and Public Safety Psychologist. With more than 20 years of experience serving over 100 police and public safety agencies, authoring seven books on first responder psychology and resilience, and leading responses to some of the most significant critical incidents in U.S. history, she is a nationally recognized authority in trauma, peer support, and officer wellness. Her leadership includes senior roles within the International Association of Chiefs of Police, authorship of national guidelines, and the creation of Southern California's Regional Peer Support Program.",
-      image: ginaGallivan
+      // image removed - was incorrectly assigned
     }
   ]
 };

@@ -91,7 +91,7 @@ const Admissions = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0 p-8 text-center">
             <p className="text-cream text-lg md:text-xl font-serif max-w-2xl mx-auto">
-              A welcoming environment for your healing journey
+              A calming environment for your healing journey
             </p>
           </div>
         </div>

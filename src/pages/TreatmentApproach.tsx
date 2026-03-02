@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Brain, Heart, Users, Dumbbell, Leaf, Moon, Activity, Apple } from "lucide-react";
 import meditationHero from "@/assets/meditation-hero.jpg";
-import treatmentRoom from "@/assets/treatment-room.jpg";
+import firstRespondersBadges from "@/assets/first-responders-badges-clean.png";
 import groupYoga from "@/assets/group-yoga.jpg";
 import familySupport from "@/assets/family-support.jpg";
 import fitnessTraining from "@/assets/fitness-training.jpg";
@@ -51,9 +51,9 @@ const TreatmentApproach = () => {
             </div>
             <div className="relative">
               <img 
-                src={treatmentRoom} 
-                alt="Professional therapy room" 
-                className="rounded-lg shadow-xl w-full h-[350px] object-cover"
+                src={firstRespondersBadges} 
+                alt="First responder badges - EMT, Fire, Police" 
+                className="rounded-lg shadow-xl w-full h-[350px] object-contain bg-black"
               />
             </div>
           </div>

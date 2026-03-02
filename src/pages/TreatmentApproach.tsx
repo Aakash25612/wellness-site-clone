@@ -53,7 +53,7 @@ const TreatmentApproach = () => {
               <img 
                 src={firstRespondersBadges} 
                 alt="First responder badges - EMT, Fire, Police" 
-                className="rounded-lg shadow-xl w-full h-[350px] object-contain bg-black"
+                className="rounded-lg shadow-xl w-full object-contain bg-black p-6"
               />
             </div>
           </div>

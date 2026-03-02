@@ -4,7 +4,7 @@ import ProgramTimeline from "@/components/ProgramTimeline";
 import Footer from "@/components/Footer";
 import { Check } from "lucide-react";
 import healingPath from "@/assets/healing-path.jpg";
-import treatmentRoom from "@/assets/treatment-room.jpg";
+import relaxingWater from "@/assets/relaxing-water.jpg";
 
 const weeklySchedule = [
   { day: "Monday", activities: ["Individual Therapy", "Personal Training", "Nutritional Counseling"] },
@@ -77,16 +77,10 @@ const ProgramStructure = () => {
       <section className="py-0">
         <div className="relative h-[300px] md:h-[400px]">
           <img 
-            src={treatmentRoom} 
-            alt="Our treatment facility" 
+            src={relaxingWater} 
+            alt="Relaxing wellness environment" 
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />
-          <div className="absolute bottom-0 left-0 right-0 p-8 text-center">
-            <p className="text-cream text-lg md:text-xl font-serif max-w-2xl mx-auto">
-              A comfortable, professional environment designed for healing
-            </p>
-          </div>
         </div>
       </section>
       

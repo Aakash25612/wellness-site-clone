@@ -8,7 +8,7 @@ import StatisticsSection from "@/components/StatisticsSection";
 import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import treatmentRoom from "@/assets/treatment-room.jpg";
+import teamHands from "@/assets/team-hands.jpg";
 import groupYoga from "@/assets/group-yoga.jpg";
 import equineTherapy from "@/assets/equine-therapy.jpg";
 import fitnessTraining from "@/assets/fitness-training.jpg";
@@ -18,7 +18,7 @@ const quickLinks = [
     to: "/our-team",
     title: "Our Team",
     description: "Licensed clinicians and wellness specialists",
-    image: treatmentRoom
+    image: teamHands
   },
   {
     to: "/program-structure",

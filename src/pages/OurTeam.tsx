@@ -2,7 +2,7 @@ import TopBar from "@/components/TopBar";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { DollarSign, Salad, Heart, Brain, Users, Dumbbell } from "lucide-react";
-import treatmentRoom from "@/assets/treatment-room.jpg";
+import teamHands from "@/assets/team-hands.jpg";
 import ginaGallivanPhoto from "@/assets/gina-gallivan-photo.jpg";
 import debraBennettPhoto from "@/assets/gina-gallivan.jpg";
 import alanCortes from "@/assets/alan-cortes.jpg";
@@ -228,7 +228,7 @@ const OurTeam = () => {
       <section className="relative min-h-[400px] md:min-h-[500px]">
         <div 
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${treatmentRoom})` }}
+          style={{ backgroundImage: `url(${teamHands})` }}
         />
         <div className="absolute inset-0 bg-navy/75" />
         <div className="relative container mx-auto px-4 py-24 md:py-32 text-center">

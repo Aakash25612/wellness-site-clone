@@ -79,7 +79,8 @@ const ProgramStructure = () => {
           <img 
             src={relaxingWater} 
             alt="Relaxing wellness environment" 
-            className="w-full h-full object-cover object-center"
+            className="w-full h-full object-cover"
+            style={{ objectPosition: 'center 30%' }}
           />
         </div>
       </section>

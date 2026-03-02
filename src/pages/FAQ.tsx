@@ -102,7 +102,7 @@ const FAQ = () => {
       <section className="relative min-h-[350px] md:min-h-[400px]">
         <div 
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${meditationHero})` }}
+          style={{ backgroundImage: `url(${faqHero})` }}
         />
         <div className="absolute inset-0 bg-navy/70" />
         <div className="relative container mx-auto px-4 py-20 md:py-28 text-center">

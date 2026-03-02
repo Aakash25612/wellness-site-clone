@@ -79,6 +79,7 @@ const ProgramStructure = () => {
           <img 
             src={relaxingWater} 
             alt="Relaxing wellness environment" 
+            loading="lazy"
             className="w-full h-full object-cover"
             style={{ objectPosition: 'center 30%' }}
           />

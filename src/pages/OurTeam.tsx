@@ -168,6 +168,7 @@ const TeamMemberCard = ({ name, role, bio, image }: { name: string; role: string
       <img 
         src={image} 
         alt={name} 
+        loading="lazy"
         className="w-20 h-20 mx-auto mb-4 rounded-full object-cover"
       />
     ) : (
@@ -196,6 +197,7 @@ const LeaderCard = ({ name, role, bio, image }: { name: string; role: string; bi
         <img 
           src={image} 
           alt={name} 
+          loading="lazy"
           className="w-32 h-32 rounded-full object-cover flex-shrink-0"
         />
       ) : (

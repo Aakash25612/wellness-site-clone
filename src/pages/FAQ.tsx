@@ -7,7 +7,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import meditationHero from "@/assets/meditation-hero.jpg";
+import faqHero from "@/assets/faq-hero.jpg";
 
 const faqs = [
   {

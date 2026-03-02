@@ -75,11 +75,11 @@ const ProgramStructure = () => {
 
       {/* Facility Image Section */}
       <section className="py-0">
-        <div className="relative h-[300px] md:h-[400px]">
+        <div className="relative h-[400px] md:h-[500px]">
           <img 
             src={relaxingWater} 
             alt="Relaxing wellness environment" 
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-center"
           />
         </div>
       </section>

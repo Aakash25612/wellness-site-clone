@@ -85,6 +85,7 @@ const Admissions = () => {
           <img 
             src={facilityExterior} 
             alt="Our clinical facility" 
+            loading="lazy"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />

@@ -53,6 +53,7 @@ const TreatmentApproach = () => {
               <img 
                 src={firstRespondersBadges} 
                 alt="First responder badges - EMT, Fire, Police" 
+                loading="lazy"
                 className="rounded-lg shadow-xl w-full object-contain bg-black p-6"
               />
             </div>
@@ -122,6 +123,7 @@ const TreatmentApproach = () => {
               <img 
                 src={groupYoga} 
                 alt="Group wellness session" 
+                loading="lazy"
                 className="rounded-lg shadow-xl w-full h-[400px] object-cover"
               />
             </div>
@@ -137,6 +139,7 @@ const TreatmentApproach = () => {
               <img 
                 src={familySupport} 
                 alt="Family support and connection" 
+                loading="lazy"
                 className="rounded-lg shadow-xl w-full h-[400px] object-cover"
               />
             </div>
@@ -219,6 +222,7 @@ const TreatmentApproach = () => {
               <img 
                 src={biofeedback} 
                 alt="Biofeedback and nervous system regulation" 
+                loading="lazy"
                 className="rounded-lg shadow-xl w-full h-[400px] object-cover"
               />
             </div>
@@ -234,6 +238,7 @@ const TreatmentApproach = () => {
               <img 
                 src={fitnessTraining} 
                 alt="Professional fitness training facility" 
+                loading="lazy"
                 className="rounded-lg shadow-xl w-full h-[400px] object-cover"
               />
             </div>
@@ -295,6 +300,7 @@ const TreatmentApproach = () => {
               <img 
                 src={nutritionHealthy} 
                 alt="Healthy nutrition for recovery" 
+                loading="lazy"
                 className="rounded-lg shadow-xl w-full h-[400px] object-cover"
               />
             </div>
@@ -310,6 +316,7 @@ const TreatmentApproach = () => {
               <img 
                 src={equineTherapy} 
                 alt="Equine therapy" 
+                loading="lazy"
                 className="rounded-lg shadow-xl w-full h-[400px] object-cover"
               />
             </div>

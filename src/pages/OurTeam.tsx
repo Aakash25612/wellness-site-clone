@@ -6,6 +6,23 @@ import teamSilhouetteHero from "@/assets/team-silhouette-hero.jpg";
 import ginaGallivanPhoto from "@/assets/gina-gallivan-photo.jpg";
 import debraBennettPhoto from "@/assets/gina-gallivan.jpg";
 import alanCortes from "@/assets/alan-cortes.jpg";
+import jeffreyMilleganPhoto from "@/assets/team/jeffrey-millegan.png";
+import shonnaHillPhoto from "@/assets/team/shonna-hill.png";
+import alejandroZavalaPhoto from "@/assets/team/alejandro-zavala.png";
+import austinGrinbergPhoto from "@/assets/team/austin-grinberg.png";
+import gabeLaraPhoto from "@/assets/team/gabe-lara.png";
+import londonMcBridePhoto from "@/assets/team/london-mcbride.png";
+import jasonLoyaPhoto from "@/assets/team/jason-loya.png";
+import ericHydePhoto from "@/assets/team/eric-hyde.png";
+import lindaBrianSeitzPhoto from "@/assets/team/linda-brian-seitz.png";
+import georgeCruzPhoto from "@/assets/team/george-cruz.png";
+import braunsonLillyPhoto from "@/assets/team/braunson-lilly.png";
+import jannaPaynePhoto from "@/assets/team/janna-payne.png";
+import jeanineMangognaPhoto from "@/assets/team/jeanine-mangogna.png";
+import danSukolPhoto from "@/assets/team/dan-sukol.png";
+import markWershingPhoto from "@/assets/team/mark-wershing.png";
+import michelleTascoePhoto from "@/assets/team/michelle-tascoe.png";
+import drDisienaPhoto from "@/assets/team/dr-disiena.png";
 
 // Leadership
 const leadership = {

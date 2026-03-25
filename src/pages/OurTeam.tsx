@@ -96,7 +96,8 @@ const clinicalTeamSection = {
         {
           name: "Alejandro Zavala, Psy.D., LMFT, CAADC II",
           role: "Trauma and Addiction Counselor",
-          bio: "Dr. Zavala has over 12 years of experience treating trauma, substance use disorders, and stress-related conditions. His clinical work focuses on first responders and high-risk populations, with expertise in suicide prevention, addiction treatment, and culturally competent care. He is known for creating psychologically safe, direct, and effective treatment environments that support recovery, resilience, and long-term functioning."
+          bio: "Dr. Zavala has over 12 years of experience treating trauma, substance use disorders, and stress-related conditions. His clinical work focuses on first responders and high-risk populations, with expertise in suicide prevention, addiction treatment, and culturally competent care. He is known for creating psychologically safe, direct, and effective treatment environments that support recovery, resilience, and long-term functioning.",
+          image: alejandroZavalaPhoto
         },
         {
           name: "Tina Aghai, LMFT",

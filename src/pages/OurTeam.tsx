@@ -6,6 +6,23 @@ import teamSilhouetteHero from "@/assets/team-silhouette-hero.jpg";
 import ginaGallivanPhoto from "@/assets/gina-gallivan-photo.jpg";
 import debraBennettPhoto from "@/assets/gina-gallivan.jpg";
 import alanCortes from "@/assets/alan-cortes.jpg";
+import jeffreyMilleganPhoto from "@/assets/team/jeffrey-millegan.png";
+import shonnaHillPhoto from "@/assets/team/shonna-hill.png";
+import alejandroZavalaPhoto from "@/assets/team/alejandro-zavala.png";
+import austinGrinbergPhoto from "@/assets/team/austin-grinberg.png";
+import gabeLaraPhoto from "@/assets/team/gabe-lara.png";
+import londonMcBridePhoto from "@/assets/team/london-mcbride.png";
+import jasonLoyaPhoto from "@/assets/team/jason-loya.png";
+import ericHydePhoto from "@/assets/team/eric-hyde.png";
+import lindaBrianSeitzPhoto from "@/assets/team/linda-brian-seitz.png";
+import georgeCruzPhoto from "@/assets/team/george-cruz.png";
+import braunsonLillyPhoto from "@/assets/team/braunson-lilly.png";
+import jannaPaynePhoto from "@/assets/team/janna-payne.png";
+import jeanineMangognaPhoto from "@/assets/team/jeanine-mangogna.png";
+import danSukolPhoto from "@/assets/team/dan-sukol.png";
+import markWershingPhoto from "@/assets/team/mark-wershing.png";
+import michelleTascoePhoto from "@/assets/team/michelle-tascoe.png";
+import drDisienaPhoto from "@/assets/team/dr-disiena.png";
 
 // Leadership
 const leadership = {
@@ -36,7 +53,8 @@ const clinicalTeamSection = {
         {
           name: "Jeffrey Millegan, M.D. MPH DFAPA, CAPT(ret)",
           role: "Board Certified Psychiatrist",
-          bio: "Dr. Millegan recently retired from a 21 year career with the Navy that included 2 tours to Iraq, serving as the Navy Psychiatry Specialty Leader and being awarded the Tri-Service Psychiatry lifetime achievement award, Navy Psychiatry lifetime achievement award and Military Health System Trailblazer Award."
+          bio: "Dr. Millegan recently retired from a 21 year career with the Navy that included 2 tours to Iraq, serving as the Navy Psychiatry Specialty Leader and being awarded the Tri-Service Psychiatry lifetime achievement award, Navy Psychiatry lifetime achievement award and Military Health System Trailblazer Award.",
+          image: jeffreyMilleganPhoto
         },
         {
           name: "Joe Stabler",
@@ -67,7 +85,8 @@ const clinicalTeamSection = {
         {
           name: "Shonna Hill, Psy.D.",
           role: "Clinical Director",
-          bio: "Dr. Hill a licensed and highly experienced police and public safety psychologist and former police officer with specialized training in forensic traumatology and emergency crisis response. She has responded as lead psychologist to more than 500 critical incidents, is the creator of a suicide-prevention assessment scale for law enforcement, and has conducted nationally recognized research on officer wellness and social support. Dr. Hill also serves as a POST-certified academy instructor and has extensive experience treating PTSD, complex trauma, and stress-related disorders in first responders, veterans, and their families."
+          bio: "Dr. Hill a licensed and highly experienced police and public safety psychologist and former police officer with specialized training in forensic traumatology and emergency crisis response. She has responded as lead psychologist to more than 500 critical incidents, is the creator of a suicide-prevention assessment scale for law enforcement, and has conducted nationally recognized research on officer wellness and social support. Dr. Hill also serves as a POST-certified academy instructor and has extensive experience treating PTSD, complex trauma, and stress-related disorders in first responders, veterans, and their families.",
+          image: shonnaHillPhoto
         }
       ]
     },
@@ -77,7 +96,8 @@ const clinicalTeamSection = {
         {
           name: "Alejandro Zavala, Psy.D., LMFT, CAADC II",
           role: "Trauma and Addiction Counselor",
-          bio: "Dr. Zavala has over 12 years of experience treating trauma, substance use disorders, and stress-related conditions. His clinical work focuses on first responders and high-risk populations, with expertise in suicide prevention, addiction treatment, and culturally competent care. He is known for creating psychologically safe, direct, and effective treatment environments that support recovery, resilience, and long-term functioning."
+          bio: "Dr. Zavala has over 12 years of experience treating trauma, substance use disorders, and stress-related conditions. His clinical work focuses on first responders and high-risk populations, with expertise in suicide prevention, addiction treatment, and culturally competent care. He is known for creating psychologically safe, direct, and effective treatment environments that support recovery, resilience, and long-term functioning.",
+          image: alejandroZavalaPhoto
         },
         {
           name: "Tina Aghai, LMFT",
@@ -98,7 +118,8 @@ const clinicalTeamSection = {
         {
           name: "Austin Grinberg, Ph.D., DBSM",
           role: "Behavioral Sleep Medicine Specialist",
-          bio: "Dr. Grinberg is a California-licensed clinical psychologist and board-certified specialist in Behavioral Sleep Medicine, with expertise in treating insomnia, nightmares, circadian rhythm disorders, and sleep disruption related to trauma and stress. He trains healthcare providers in Cognitive Behavioral Therapy for Insomnia and applies evidence-based behavioral medicine to improve sleep, recovery, and overall functioning in high-stress populations."
+          bio: "Dr. Grinberg is a California-licensed clinical psychologist and board-certified specialist in Behavioral Sleep Medicine, with expertise in treating insomnia, nightmares, circadian rhythm disorders, and sleep disruption related to trauma and stress. He trains healthcare providers in Cognitive Behavioral Therapy for Insomnia and applies evidence-based behavioral medicine to improve sleep, recovery, and overall functioning in high-stress populations.",
+          image: austinGrinbergPhoto
         }
       ]
     }
@@ -109,24 +130,24 @@ const clinicalTeamSection = {
 const peerSupportWellnessTeam = {
   title: "Peer Support & Wellness Team",
   members: [
-    { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", bio: "With decades of law enforcement experience, Gabe brings firsthand understanding of the challenges faced by first responders." },
+    { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", bio: "With decades of law enforcement experience, Gabe brings firsthand understanding of the challenges faced by first responders.", image: gabeLaraPhoto },
     { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt.", bio: "Ish combines his extensive police background with compassionate peer support expertise." },
-    { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective", bio: "London's investigative background and empathetic approach make him an invaluable team member." },
-    { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", bio: "Jason understands the unique pressures of fire service and helps firefighters navigate their recovery." },
-    { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt.", bio: "Eric's leadership experience translates into effective support for those in crisis." },
-    { name: "Linda & Brian Seitz", role: "Retired Police Captain", bio: "This dynamic duo brings combined decades of police experience and couples counseling expertise." },
+    { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective", bio: "London's investigative background and empathetic approach make him an invaluable team member.", image: londonMcBridePhoto },
+    { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", bio: "Jason understands the unique pressures of fire service and helps firefighters navigate their recovery.", image: jasonLoyaPhoto },
+    { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt.", bio: "Eric's leadership experience translates into effective support for those in crisis.", image: ericHydePhoto },
+    { name: "Linda & Brian Seitz", role: "Retired Police Captain", bio: "This dynamic duo brings combined decades of police experience and couples counseling expertise.", image: lindaBrianSeitzPhoto },
     { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center", bio: "Jonathan brings innovative wellness technology and veteran-focused healing approaches." },
-    { name: "George Cruz", role: "Personal Trainer", bio: "George specializes in trauma-informed fitness training that rebuilds physical and mental resilience." },
-    { name: "Braunson Lilly", role: "Nutritionist and Biohacker", bio: "Braunson optimizes healing through cutting-edge nutrition and biohacking strategies." },
-    { name: "Janna Payne", role: "Workers' Comp Specialist", bio: "Janna navigates the complex workers' compensation system to ensure you get the coverage you deserve." },
-    { name: "Jeanine Mangogna", role: "Trauma-Informed Yoga Instructor", bio: "Jeanine guides gentle, body-aware yoga practices designed for trauma recovery." },
+    { name: "George Cruz", role: "Personal Trainer", bio: "George specializes in trauma-informed fitness training that rebuilds physical and mental resilience.", image: georgeCruzPhoto },
+    { name: "Braunson Lilly", role: "Nutritionist and Biohacker", bio: "Braunson optimizes healing through cutting-edge nutrition and biohacking strategies.", image: braunsonLillyPhoto },
+    { name: "Janna Payne", role: "Workers' Comp Specialist", bio: "Janna navigates the complex workers' compensation system to ensure you get the coverage you deserve.", image: jannaPaynePhoto },
+    { name: "Jeanine Mangogna", role: "Trauma-Informed Yoga Instructor", bio: "Jeanine guides gentle, body-aware yoga practices designed for trauma recovery.", image: jeanineMangognaPhoto },
     { name: "Rana Parker", role: "Law Enforcement/Shift Work Specialist", bio: "Rana addresses the unique health challenges of shift work and irregular schedules." },
-    { name: "Dr. Douglas DiSiena", role: "Chiropractic, Brain Wellness & Nutrition", bio: "Dr. DiSiena provides holistic physical and neurological wellness support." },
+    { name: "Dr. Douglas DiSiena", role: "Chiropractic, Brain Wellness & Nutrition", bio: "Dr. DiSiena provides holistic physical and neurological wellness support.", image: drDisienaPhoto },
     { name: "Sam Reed", role: "Lieutenant/Group Facilitator", bio: "Sam facilitates powerful group sessions that build connection and shared healing." },
-    { name: "Dan Sukol", role: "Chaplain & Retired Police Officer", bio: "Dan provides spiritual support with deep understanding of law enforcement culture." },
+    { name: "Dan Sukol", role: "Chaplain & Retired Police Officer", bio: "Dan provides spiritual support with deep understanding of law enforcement culture.", image: danSukolPhoto },
     { name: "Raul Alarcon", role: "Retired Sgt", bio: "Raul brings sergeant-level experience and peer support expertise." },
-    { name: "Sgt. Mark Wershing", role: "Retired Police Helicopter Pilot", bio: "Mark's unique aviation background provides perspective on high-stress operational roles." },
-    { name: "Michelle Tascoe", role: "Financial Coaching", bio: "Michelle helps reduce financial stress through practical coaching and planning." },
+    { name: "Sgt. Mark Wershing", role: "Retired Police Helicopter Pilot", bio: "Mark's unique aviation background provides perspective on high-stress operational roles.", image: markWershingPhoto },
+    { name: "Michelle Tascoe", role: "Financial Coaching", bio: "Michelle helps reduce financial stress through practical coaching and planning.", image: michelleTascoePhoto },
   ],
   coachingRoles: [
     {
@@ -317,11 +338,20 @@ const OurTeam = () => {
                   key={index}
                   className="bg-card rounded-lg p-6 shadow-md hover:shadow-lg transition-all border border-border"
                 >
-                  <div className="w-16 h-16 mx-auto mb-4 bg-navy rounded-full flex items-center justify-center">
-                    <span className="font-serif text-lg text-cream font-medium">
-                      {member.name.split(" ").map(n => n[0]).join("").slice(0, 2)}
-                    </span>
-                  </div>
+                  {member.image ? (
+                    <img 
+                      src={member.image} 
+                      alt={member.name} 
+                      loading="lazy"
+                      className="w-16 h-16 mx-auto mb-4 rounded-full object-cover"
+                    />
+                  ) : (
+                    <div className="w-16 h-16 mx-auto mb-4 bg-navy rounded-full flex items-center justify-center">
+                      <span className="font-serif text-lg text-cream font-medium">
+                        {member.name.split(" ").map(n => n[0]).join("").slice(0, 2)}
+                      </span>
+                    </div>
+                  )}
                   <h4 className="font-serif text-navy font-medium text-lg mb-1 text-center">
                     {member.name}
                   </h4>

@@ -1,16 +1,27 @@
+import gabeLaraPhoto from "@/assets/team/gabe-lara.png";
+import londonMcBridePhoto from "@/assets/team/london-mcbride.png";
+import jasonLoyaPhoto from "@/assets/team/jason-loya.png";
+import ericHydePhoto from "@/assets/team/eric-hyde.png";
+import lindaBrianSeitzPhoto from "@/assets/team/linda-brian-seitz.png";
+import georgeCruzPhoto from "@/assets/team/george-cruz.png";
+import braunsonLillyPhoto from "@/assets/team/braunson-lilly.png";
+import jannaPaynePhoto from "@/assets/team/janna-payne.png";
+import jeanineMangognaPhoto from "@/assets/team/jeanine-mangogna.png";
+import jeffreyMilleganPhoto from "@/assets/team/jeffrey-millegan.png";
+
 const teamMembers = [
-  { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt." },
+  { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", image: gabeLaraPhoto },
   { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt." },
-  { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective" },
-  { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief" },
-  { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt." },
-  { name: "Linda & Brian Seitz", role: "Retired police captain" },
-  { name: "Jeffrey Millegan M.D.", role: "Former U.S. Naval and Air Force Psychiatrist" },
+  { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective", image: londonMcBridePhoto },
+  { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", image: jasonLoyaPhoto },
+  { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt.", image: ericHydePhoto },
+  { name: "Linda & Brian Seitz", role: "Retired police captain", image: lindaBrianSeitzPhoto },
+  { name: "Jeffrey Millegan M.D.", role: "Former U.S. Naval and Air Force Psychiatrist", image: jeffreyMilleganPhoto },
   { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center" },
-  { name: "George Cruz", role: "Personal Trainer" },
-  { name: "Braunson Lilly", role: "Nutritionist and Biohacker" },
-  { name: "Janna Payne", role: "Workers' Comp Specialist" },
-  { name: "Jeanine Mangogna", role: "Trauma-Informed Yoga Instructor" },
+  { name: "George Cruz", role: "Personal Trainer", image: georgeCruzPhoto },
+  { name: "Braunson Lilly", role: "Nutritionist and Biohacker", image: braunsonLillyPhoto },
+  { name: "Janna Payne", role: "Workers' Comp Specialist", image: jannaPaynePhoto },
+  { name: "Jeanine Mangogna", role: "Trauma-Informed Yoga Instructor", image: jeanineMangognaPhoto },
 ];
 
 const TeamSection = () => {
@@ -33,11 +44,20 @@ const TeamSection = () => {
               key={index}
               className="bg-card rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow"
             >
-              <div className="w-24 h-24 mx-auto mb-4 bg-navy/10 rounded-full flex items-center justify-center">
-                <span className="font-serif text-2xl text-navy font-medium">
-                  {member.name.split(" ").map(n => n[0]).join("").slice(0, 2)}
-                </span>
-              </div>
+              {member.image ? (
+                <img 
+                  src={member.image} 
+                  alt={member.name} 
+                  loading="lazy"
+                  className="w-24 h-24 mx-auto mb-4 rounded-full object-cover"
+                />
+              ) : (
+                <div className="w-24 h-24 mx-auto mb-4 bg-navy/10 rounded-full flex items-center justify-center">
+                  <span className="font-serif text-2xl text-navy font-medium">
+                    {member.name.split(" ").map(n => n[0]).join("").slice(0, 2)}
+                  </span>
+                </div>
+              )}
               <h3 className="font-serif text-navy font-medium text-lg mb-2">
                 {member.name}
               </h3>

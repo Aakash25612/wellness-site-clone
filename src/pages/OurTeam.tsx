@@ -23,6 +23,8 @@ import danSukolPhoto from "@/assets/team/dan-sukol.png";
 import markWershingPhoto from "@/assets/team/mark-wershing.png";
 import michelleTascoePhoto from "@/assets/team/michelle-tascoe.png";
 import drDisienaPhoto from "@/assets/team/dr-disiena.png";
+import ranaParkerPhoto from "@/assets/team/rana-parker.png";
+import samReedPhoto from "@/assets/team/sam-reed.png";
 
 // Leadership
 const leadership = {
@@ -141,9 +143,9 @@ const peerSupportWellnessTeam = {
     { name: "Braunson Lilly", role: "Nutritionist and Biohacker", bio: "Braunson optimizes healing through cutting-edge nutrition and biohacking strategies.", image: braunsonLillyPhoto },
     { name: "Janna Payne", role: "Workers' Comp Specialist", bio: "Janna navigates the complex workers' compensation system to ensure you get the coverage you deserve.", image: jannaPaynePhoto },
     { name: "Jeanine Mangogna", role: "Trauma-Informed Yoga Instructor", bio: "Jeanine guides gentle, body-aware yoga practices designed for trauma recovery.", image: jeanineMangognaPhoto },
-    { name: "Rana Parker", role: "Law Enforcement/Shift Work Specialist", bio: "Rana addresses the unique health challenges of shift work and irregular schedules." },
+    { name: "Rana Parker", role: "Law Enforcement/Shift Work Specialist", bio: "Rana addresses the unique health challenges of shift work and irregular schedules.", image: ranaParkerPhoto },
     { name: "Dr. Douglas DiSiena", role: "Chiropractic, Brain Wellness & Nutrition", bio: "Dr. DiSiena provides holistic physical and neurological wellness support.", image: drDisienaPhoto },
-    { name: "Sam Reed", role: "Lieutenant/Group Facilitator", bio: "Sam facilitates powerful group sessions that build connection and shared healing." },
+    { name: "Sam Reed", role: "Lieutenant/Group Facilitator", bio: "Sam facilitates powerful group sessions that build connection and shared healing.", image: samReedPhoto },
     { name: "Dan Sukol", role: "Chaplain & Retired Police Officer", bio: "Dan provides spiritual support with deep understanding of law enforcement culture.", image: danSukolPhoto },
     { name: "Raul Alarcon", role: "Retired Sgt", bio: "Raul brings sergeant-level experience and peer support expertise." },
     { name: "Sgt. Mark Wershing", role: "Retired Police Helicopter Pilot", bio: "Mark's unique aviation background provides perspective on high-stress operational roles.", image: markWershingPhoto },

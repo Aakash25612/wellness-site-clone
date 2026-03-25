@@ -118,7 +118,8 @@ const clinicalTeamSection = {
         {
           name: "Austin Grinberg, Ph.D., DBSM",
           role: "Behavioral Sleep Medicine Specialist",
-          bio: "Dr. Grinberg is a California-licensed clinical psychologist and board-certified specialist in Behavioral Sleep Medicine, with expertise in treating insomnia, nightmares, circadian rhythm disorders, and sleep disruption related to trauma and stress. He trains healthcare providers in Cognitive Behavioral Therapy for Insomnia and applies evidence-based behavioral medicine to improve sleep, recovery, and overall functioning in high-stress populations."
+          bio: "Dr. Grinberg is a California-licensed clinical psychologist and board-certified specialist in Behavioral Sleep Medicine, with expertise in treating insomnia, nightmares, circadian rhythm disorders, and sleep disruption related to trauma and stress. He trains healthcare providers in Cognitive Behavioral Therapy for Insomnia and applies evidence-based behavioral medicine to improve sleep, recovery, and overall functioning in high-stress populations.",
+          image: austinGrinbergPhoto
         }
       ]
     }

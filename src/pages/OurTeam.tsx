@@ -53,7 +53,8 @@ const clinicalTeamSection = {
         {
           name: "Jeffrey Millegan, M.D. MPH DFAPA, CAPT(ret)",
           role: "Board Certified Psychiatrist",
-          bio: "Dr. Millegan recently retired from a 21 year career with the Navy that included 2 tours to Iraq, serving as the Navy Psychiatry Specialty Leader and being awarded the Tri-Service Psychiatry lifetime achievement award, Navy Psychiatry lifetime achievement award and Military Health System Trailblazer Award."
+          bio: "Dr. Millegan recently retired from a 21 year career with the Navy that included 2 tours to Iraq, serving as the Navy Psychiatry Specialty Leader and being awarded the Tri-Service Psychiatry lifetime achievement award, Navy Psychiatry lifetime achievement award and Military Health System Trailblazer Award.",
+          image: jeffreyMilleganPhoto
         },
         {
           name: "Joe Stabler",

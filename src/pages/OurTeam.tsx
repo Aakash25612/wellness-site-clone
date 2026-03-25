@@ -25,6 +25,7 @@ import michelleTascoePhoto from "@/assets/team/michelle-tascoe.png";
 import drDisienaPhoto from "@/assets/team/dr-disiena.png";
 import ranaParkerPhoto from "@/assets/team/rana-parker.png";
 import samReedPhoto from "@/assets/team/sam-reed.png";
+import danielDuellPhoto from "@/assets/team/daniel-duell.png";
 
 // Leadership
 const leadership = {

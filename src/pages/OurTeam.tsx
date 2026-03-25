@@ -23,6 +23,8 @@ import danSukolPhoto from "@/assets/team/dan-sukol.png";
 import markWershingPhoto from "@/assets/team/mark-wershing.png";
 import michelleTascoePhoto from "@/assets/team/michelle-tascoe.png";
 import drDisienaPhoto from "@/assets/team/dr-disiena.png";
+import ranaParkerPhoto from "@/assets/team/rana-parker.png";
+import samReedPhoto from "@/assets/team/sam-reed.png";
 
 // Leadership
 const leadership = {

@@ -51,7 +51,8 @@ const clinicalTeamSection = {
         {
           name: "Daniel Duell, M.D.",
           role: "Board Certified Psychiatrist",
-          bio: "Dr. Duell is a board-certified psychiatrist specializing in trauma- and addiction-focused psychiatric care for first responders, including medication-assisted treatment when indicated. His approach emphasizes precise diagnosis and the lowest effective use of medication within an integrated, whole-person treatment model."
+          bio: "Dr. Duell is a board-certified psychiatrist specializing in trauma- and addiction-focused psychiatric care for first responders, including medication-assisted treatment when indicated. His approach emphasizes precise diagnosis and the lowest effective use of medication within an integrated, whole-person treatment model.",
+          image: danielDuellPhoto
         },
         {
           name: "Jeffrey Millegan, M.D. MPH DFAPA, CAPT(ret)",

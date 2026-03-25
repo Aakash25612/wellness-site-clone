@@ -85,7 +85,8 @@ const clinicalTeamSection = {
         {
           name: "Shonna Hill, Psy.D.",
           role: "Clinical Director",
-          bio: "Dr. Hill a licensed and highly experienced police and public safety psychologist and former police officer with specialized training in forensic traumatology and emergency crisis response. She has responded as lead psychologist to more than 500 critical incidents, is the creator of a suicide-prevention assessment scale for law enforcement, and has conducted nationally recognized research on officer wellness and social support. Dr. Hill also serves as a POST-certified academy instructor and has extensive experience treating PTSD, complex trauma, and stress-related disorders in first responders, veterans, and their families."
+          bio: "Dr. Hill a licensed and highly experienced police and public safety psychologist and former police officer with specialized training in forensic traumatology and emergency crisis response. She has responded as lead psychologist to more than 500 critical incidents, is the creator of a suicide-prevention assessment scale for law enforcement, and has conducted nationally recognized research on officer wellness and social support. Dr. Hill also serves as a POST-certified academy instructor and has extensive experience treating PTSD, complex trauma, and stress-related disorders in first responders, veterans, and their families.",
+          image: shonnaHillPhoto
         }
       ]
     },

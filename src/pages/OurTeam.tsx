@@ -338,11 +338,20 @@ const OurTeam = () => {
                   key={index}
                   className="bg-card rounded-lg p-6 shadow-md hover:shadow-lg transition-all border border-border"
                 >
-                  <div className="w-16 h-16 mx-auto mb-4 bg-navy rounded-full flex items-center justify-center">
-                    <span className="font-serif text-lg text-cream font-medium">
-                      {member.name.split(" ").map(n => n[0]).join("").slice(0, 2)}
-                    </span>
-                  </div>
+                  {member.image ? (
+                    <img 
+                      src={member.image} 
+                      alt={member.name} 
+                      loading="lazy"
+                      className="w-16 h-16 mx-auto mb-4 rounded-full object-cover"
+                    />
+                  ) : (
+                    <div className="w-16 h-16 mx-auto mb-4 bg-navy rounded-full flex items-center justify-center">
+                      <span className="font-serif text-lg text-cream font-medium">
+                        {member.name.split(" ").map(n => n[0]).join("").slice(0, 2)}
+                      </span>
+                    </div>
+                  )}
                   <h4 className="font-serif text-navy font-medium text-lg mb-1 text-center">
                     {member.name}
                   </h4>

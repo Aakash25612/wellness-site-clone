@@ -1,39 +1,38 @@
 
 
-## Fix Link Preview Icon (Remove Lovable Heart Logo)
+## Plan: Add Team Photos and New Members
 
-### The Problem
-When you share your website link in chat apps (iMessage, WhatsApp, etc.), a colorful Lovable heart logo appears next to the site name. This happens because:
-- The favicon reference may not be loading correctly
-- Missing Apple Touch Icon which chat apps prefer for link previews
+### Summary
+Add photos for 6 existing team members, add 2 new team members (Jason Hymes and Barbara C. Pavlo), and update Tina Aghai's bio.
 
-### The Solution
+### Photo Assignments (Existing Members)
+1. **Jordan Aronoff** — WhatsApp_Image_2026-04-09_at_01.44.03_1.jpeg
+2. **Tina Aghai** — WhatsApp_Image_2026-04-09_at_01.44.03_2.jpeg
+3. **Joe Stabley** — WhatsApp_Image_2026-04-09_at_01.44.03_3.jpeg
+4. **Jonathan Chia** — WhatsApp_Image_2026-04-09_at_01.44.03.jpeg
+5. **Raul Alarcon** — WhatsApp_Image_2026-04-09_at_01.44.05.jpeg
+6. **Ish Ververa** — image-17.png
 
-#### Step 1: Create a Proper Favicon
-Generate a favicon based on your shield logo with the following sizes:
-- **favicon.ico** - Standard browser favicon (32x32, 16x16)
-- **apple-touch-icon.png** - For iMessage and mobile apps (180x180)
-- **favicon-32x32.png** - High-res favicon
+### New Team Members
+7. **Jason Hymes, M.D., MPH, FAPCM, FASAM, QME** (image-15.png) — Added to the **Medical Director** subsection of the Clinical Team. Harvard-trained board-certified physician with 40+ years in addiction and pain medicine. Serves as Medical Director providing oversight of withdrawal management and complex medical care.
 
-The favicon will use your navy blue shield with red cross design.
+8. **Barbara C. Pavlo, Ph.D.** (image-16.png) — Added as a new subsection or under **Trauma and Addiction Counselors** in the Clinical Team. Licensed clinical psychologist with 25+ years experience, LAPD police psychologist since 2006, co-author of The Blue Morale Project.
 
-#### Step 2: Update index.html
-Add proper favicon and Apple Touch Icon references:
+### Bio Update
+- **Tina Aghai**: Replace "Information coming soon" with the provided bio about her work as an addiction specialist using insight-oriented, skills-based approach.
 
-```html
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-```
+### Technical Steps
 
-### Files to Create/Modify
-| File | Action |
-|------|--------|
-| `public/favicon.ico` | Replace with shield logo |
-| `public/favicon-32x32.png` | Create new |
-| `public/apple-touch-icon.png` | Create new (180x180) |
-| `index.html` | Update favicon references |
+1. **Copy 8 images** to `src/assets/team/` with appropriate names (jordan-aronoff.png, tina-aghai.png, joe-stabley.png, jonathan-chia.png, raul-alarcon.png, ish-ververa.png, jason-hymes.png, barbara-pavlo.png)
 
-### Important Note
-After making these changes, you MUST **publish the site** for the new icons to appear in link previews. Chat apps cache link preview data, so it may take some time for the new icon to show up even after publishing.
+2. **Update `src/pages/OurTeam.tsx`**:
+   - Add 8 new image imports
+   - Add `image` property to Jordan Aronoff, Tina Aghai, Joe Stabley, Jonathan Chia, Raul Alarcon, and Ish Ververa entries
+   - Add Jason Hymes entry to the Medical Director subsection
+   - Add Barbara C. Pavlo entry (likely as a new "Clinical Psychologist" subsection or within an appropriate existing subsection)
+   - Update Tina Aghai's bio text
+
+3. **Update `src/components/TeamSection.tsx`**:
+   - Add image imports for Jonathan Chia and Ish Ververa (if they appear in this component too)
+   - Add `image` property to their entries
 

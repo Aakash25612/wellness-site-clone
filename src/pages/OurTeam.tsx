@@ -26,6 +26,14 @@ import drDisienaPhoto from "@/assets/team/dr-disiena.png";
 import ranaParkerPhoto from "@/assets/team/rana-parker.png";
 import samReedPhoto from "@/assets/team/sam-reed.png";
 import danielDuellPhoto from "@/assets/team/daniel-duell.png";
+import jordanAronoffPhoto from "@/assets/team/jordan-aronoff.png";
+import tinaAghaiPhoto from "@/assets/team/tina-aghai.png";
+import joeStableyPhoto from "@/assets/team/joe-stabley.png";
+import jonathanChiaPhoto from "@/assets/team/jonathan-chia.png";
+import raulAlarconPhoto from "@/assets/team/raul-alarcon.png";
+import ishVerveraPhoto from "@/assets/team/ish-ververa.png";
+import jasonHymesPhoto from "@/assets/team/jason-hymes.png";
+import barbaraPavloPhoto from "@/assets/team/barbara-pavlo.png";
 
 // Leadership
 const leadership = {
@@ -61,9 +69,16 @@ const clinicalTeamSection = {
           image: jeffreyMilleganPhoto
         },
         {
+          name: "Jason Hymes, M.D., MPH, FAPCM, FASAM, QME",
+          role: "Medical Director",
+          bio: "Dr. Jason Hymes is a Harvard-trained, board-certified physician with over 40 years of experience in addiction and pain medicine. As Medical Director, he provides expert oversight of withdrawal management, complex medical care, and integrated treatment to support optimal outcomes for first responders and high-performance professionals.",
+          image: jasonHymesPhoto
+        },
+        {
           name: "Joe Stabley",
           role: "Psychiatric Physician's Assistant, Former Combat Medic & Combat Veteran",
-          bio: "Joe is a board-certified Physician Assistant with extensive experience in psychiatry, addiction medicine, and trauma-informed care, including work in residential, inpatient, and correctional treatment settings. A retired U.S. Army Special Forces medic and former Battalion Medical Officer, he brings deep operational, medical, and leadership expertise to the care of first responders, veterans, and high-risk populations. His clinical approach integrates psychopharmacology, addiction treatment, and lifestyle medicine within a collaborative, whole-person model of care."
+          bio: "Joe is a board-certified Physician Assistant with extensive experience in psychiatry, addiction medicine, and trauma-informed care, including work in residential, inpatient, and correctional treatment settings. A retired U.S. Army Special Forces medic and former Battalion Medical Officer, he brings deep operational, medical, and leadership expertise to the care of first responders, veterans, and high-risk populations. His clinical approach integrates psychopharmacology, addiction treatment, and lifestyle medicine within a collaborative, whole-person model of care.",
+          image: joeStableyPhoto
         },
         {
           name: "Debra Bennett, PMHNP",
@@ -79,7 +94,8 @@ const clinicalTeamSection = {
         {
           name: "Jordan Aronoff",
           role: "Program Director",
-          bio: "Jordan brings nearly a decade of healthcare leadership experience overseeing inpatient and outpatient treatment programs, with deep expertise in operations, quality assurance, and patient care systems. He has led multidisciplinary teams, managed complex clinical environments, and guided both daily operations and long-term strategic planning to ensure high standards of care, accountability, and program excellence."
+          bio: "Jordan brings nearly a decade of healthcare leadership experience overseeing inpatient and outpatient treatment programs, with deep expertise in operations, quality assurance, and patient care systems. He has led multidisciplinary teams, managed complex clinical environments, and guided both daily operations and long-term strategic planning to ensure high standards of care, accountability, and program excellence.",
+          image: jordanAronoffPhoto
         }
       ]
     },
@@ -106,13 +122,25 @@ const clinicalTeamSection = {
         {
           name: "Tina Aghai, LMFT",
           role: "Trauma and Addiction Counselor",
-          bio: "Information coming soon."
+          bio: "Tina Aghai is an addiction specialist who provides individual and group psychotherapy for adults struggling with substance use and co-occurring mental health challenges. She utilizes an insight-oriented, skills-based approach to help clients build self-awareness, develop healthier coping strategies, and achieve sustained recovery.",
+          image: tinaAghaiPhoto
         },
         {
           name: "Alan Cortes, LMFT",
           role: "Trauma and Addiction Counselor",
           bio: "Alan works with individuals facing substance use and co-occurring mental health challenges, with a focus on stability, accountability, and long-term recovery. His approach is direct, structured, and grounded in evidence-based treatment, integrating CBT, DBT, Narrative Therapy, and EMDR to support sustainable change.",
           image: alanCortes
+        }
+      ]
+    },
+    {
+      subtitle: "Clinical Psychologist",
+      members: [
+        {
+          name: "Barbara C. Pavlo, Ph.D.",
+          role: "Licensed Clinical Psychologist",
+          bio: "Dr. Barbara C. Pavlo is a licensed clinical psychologist with over 25 years of experience and a police psychologist for the Los Angeles Police Department since 2006. An expert in police morale and officer wellness, she provides clinical care, crisis consultation, and specialized support for high-risk operations. She is co-author of The Blue Morale Project and recipient of the LAPD Meritorious Award for suicide prevention.",
+          image: barbaraPavloPhoto
         }
       ]
     },
@@ -135,12 +163,12 @@ const peerSupportWellnessTeam = {
   title: "Peer Support & Wellness Team",
   members: [
     { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", bio: "With decades of law enforcement experience, Gabe brings firsthand understanding of the challenges faced by first responders.", image: gabeLaraPhoto },
-    { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt.", bio: "Ish combines his extensive police background with compassionate peer support expertise." },
+    { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt.", bio: "Ish combines his extensive police background with compassionate peer support expertise.", image: ishVerveraPhoto },
     { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective", bio: "London's investigative background and empathetic approach make him an invaluable team member.", image: londonMcBridePhoto },
     { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", bio: "Jason understands the unique pressures of fire service and helps firefighters navigate their recovery.", image: jasonLoyaPhoto },
     { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt.", bio: "Eric's leadership experience translates into effective support for those in crisis.", image: ericHydePhoto },
     { name: "Linda & Brian Seitz", role: "Retired Police Captain", bio: "This dynamic duo brings combined decades of police experience and couples counseling expertise.", image: lindaBrianSeitzPhoto },
-    { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center", bio: "Jonathan brings innovative wellness technology and veteran-focused healing approaches." },
+    { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center", bio: "Jonathan brings innovative wellness technology and veteran-focused healing approaches.", image: jonathanChiaPhoto },
     { name: "George Cruz", role: "Personal Trainer", bio: "George specializes in trauma-informed fitness training that rebuilds physical and mental resilience.", image: georgeCruzPhoto },
     { name: "Braunson Lilly", role: "Nutritionist and Biohacker", bio: "Braunson optimizes healing through cutting-edge nutrition and biohacking strategies.", image: braunsonLillyPhoto },
     { name: "Janna Payne", role: "Workers' Comp Specialist", bio: "Janna navigates the complex workers' compensation system to ensure you get the coverage you deserve.", image: jannaPaynePhoto },
@@ -149,7 +177,7 @@ const peerSupportWellnessTeam = {
     { name: "Dr. Douglas DiSiena", role: "Chiropractic, Brain Wellness & Nutrition", bio: "Dr. DiSiena provides holistic physical and neurological wellness support.", image: drDisienaPhoto },
     { name: "Sam Reed", role: "Lieutenant/Group Facilitator", bio: "Sam facilitates powerful group sessions that build connection and shared healing.", image: samReedPhoto },
     { name: "Dan Sukol", role: "Chaplain & Retired Police Officer", bio: "Dan provides spiritual support with deep understanding of law enforcement culture.", image: danSukolPhoto },
-    { name: "Raul Alarcon", role: "Retired Sgt", bio: "Raul brings sergeant-level experience and peer support expertise." },
+    { name: "Raul Alarcon", role: "Retired Sgt", bio: "Raul brings sergeant-level experience and peer support expertise.", image: raulAlarconPhoto },
     { name: "Sgt. Mark Wershing", role: "Retired Police Helicopter Pilot", bio: "Mark's unique aviation background provides perspective on high-stress operational roles.", image: markWershingPhoto },
     { name: "Michelle Tascoe", role: "Financial Coaching", bio: "Michelle helps reduce financial stress through practical coaching and planning.", image: michelleTascoePhoto },
   ],

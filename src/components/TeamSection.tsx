@@ -8,16 +8,18 @@ import braunsonLillyPhoto from "@/assets/team/braunson-lilly.png";
 import jannaPaynePhoto from "@/assets/team/janna-payne.png";
 import jeanineMangognaPhoto from "@/assets/team/jeanine-mangogna.png";
 import jeffreyMilleganPhoto from "@/assets/team/jeffrey-millegan.png";
+import jonathanChiaPhoto from "@/assets/team/jonathan-chia.png";
+import ishVerveraPhoto from "@/assets/team/ish-ververa.png";
 
 const teamMembers = [
   { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", image: gabeLaraPhoto },
-  { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt." },
+  { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt.", image: ishVerveraPhoto },
   { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective", image: londonMcBridePhoto },
   { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", image: jasonLoyaPhoto },
   { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt.", image: ericHydePhoto },
   { name: "Linda & Brian Seitz", role: "Retired police captain", image: lindaBrianSeitzPhoto },
   { name: "Jeffrey Millegan M.D.", role: "Former U.S. Naval and Air Force Psychiatrist", image: jeffreyMilleganPhoto },
-  { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center" },
+  { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center", image: jonathanChiaPhoto },
   { name: "George Cruz", role: "Personal Trainer", image: georgeCruzPhoto },
   { name: "Braunson Lilly", role: "Nutritionist and Biohacker", image: braunsonLillyPhoto },
   { name: "Janna Payne", role: "Workers' Comp Specialist", image: jannaPaynePhoto },

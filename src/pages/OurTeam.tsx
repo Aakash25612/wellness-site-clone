@@ -61,7 +61,7 @@ const clinicalTeamSection = {
           image: jeffreyMilleganPhoto
         },
         {
-          name: "Joe Stabler",
+          name: "Joe Stabley",
           role: "Psychiatric Physician's Assistant, Former Combat Medic & Combat Veteran",
           bio: "Joe is a board-certified Physician Assistant with extensive experience in psychiatry, addiction medicine, and trauma-informed care, including work in residential, inpatient, and correctional treatment settings. A retired U.S. Army Special Forces medic and former Battalion Medical Officer, he brings deep operational, medical, and leadership expertise to the care of first responders, veterans, and high-risk populations. His clinical approach integrates psychopharmacology, addiction treatment, and lifestyle medicine within a collaborative, whole-person model of care."
         },

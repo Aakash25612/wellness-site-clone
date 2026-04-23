@@ -27,7 +27,7 @@ import ranaParkerPhoto from "@/assets/team/rana-parker.png";
 import samReedPhoto from "@/assets/team/sam-reed.png";
 import danielDuellPhoto from "@/assets/team/daniel-duell.png";
 import jordanAronoffPhoto from "@/assets/team/jordan-aronoff.png";
-import tinaAghaiPhoto from "@/assets/team/tina-aghai.png";
+
 import joeStableyPhoto from "@/assets/team/joe-stabley.png";
 import jonathanChiaPhoto from "@/assets/team/jonathan-chia.png";
 import raulAlarconPhoto from "@/assets/team/raul-alarcon.png";

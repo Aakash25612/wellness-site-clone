@@ -27,7 +27,7 @@ import ranaParkerPhoto from "@/assets/team/rana-parker.png";
 import samReedPhoto from "@/assets/team/sam-reed.png";
 import danielDuellPhoto from "@/assets/team/daniel-duell.png";
 import jordanAronoffPhoto from "@/assets/team/jordan-aronoff.png";
-import tinaAghaiPhoto from "@/assets/team/tina-aghai.png";
+
 import joeStableyPhoto from "@/assets/team/joe-stabley.png";
 import jonathanChiaPhoto from "@/assets/team/jonathan-chia.png";
 import raulAlarconPhoto from "@/assets/team/raul-alarcon.png";
@@ -120,27 +120,16 @@ const clinicalTeamSection = {
           image: alejandroZavalaPhoto
         },
         {
-          name: "Tina Aghai, LMFT",
-          role: "Trauma and Addiction Counselor",
-          bio: "Tina Aghai is an addiction specialist who provides individual and group psychotherapy for adults struggling with substance use and co-occurring mental health challenges. She utilizes an insight-oriented, skills-based approach to help clients build self-awareness, develop healthier coping strategies, and achieve sustained recovery.",
-          image: tinaAghaiPhoto
+          name: "Barbara Pavlo, Psy.D.",
+          role: "Licensed Clinical Psychologist",
+          bio: "Dr. Barbara C. Pavlo is a licensed clinical psychologist with over 25 years of experience as a therapist, educator, consultant, and speaker. She has served as a police psychologist with the Los Angeles Police Department since 2006, providing clinical care and consulting on high-risk incidents, including SWAT barricades and hostage negotiations. A recognized expert in police morale, Dr. Pavlo has worked extensively with officers and mental health professionals and co-authored The Blue Morale Project, a key reference in the field. She was awarded the LAPD Meritorious Award for her contributions to officer suicide prevention.",
+          image: barbaraPavloPhoto
         },
         {
           name: "Alan Cortes, LMFT",
           role: "Trauma and Addiction Counselor",
           bio: "Alan works with individuals facing substance use and co-occurring mental health challenges, with a focus on stability, accountability, and long-term recovery. His approach is direct, structured, and grounded in evidence-based treatment, integrating CBT, DBT, Narrative Therapy, and EMDR to support sustainable change.",
           image: alanCortes
-        }
-      ]
-    },
-    {
-      subtitle: "Clinical Psychologist",
-      members: [
-        {
-          name: "Barbara C. Pavlo, Ph.D.",
-          role: "Licensed Clinical Psychologist",
-          bio: "Dr. Barbara C. Pavlo is a licensed clinical psychologist with over 25 years of experience and a police psychologist for the Los Angeles Police Department since 2006. An expert in police morale and officer wellness, she provides clinical care, crisis consultation, and specialized support for high-risk operations. She is co-author of The Blue Morale Project and recipient of the LAPD Meritorious Award for suicide prevention.",
-          image: barbaraPavloPhoto
         }
       ]
     },

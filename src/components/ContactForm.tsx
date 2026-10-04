@@ -4,11 +4,16 @@ import { Textarea } from "@/components/ui/textarea";
 
 const ContactForm = () => {
   const [message, setMessage] = useState("");
+  const [tried, setTried] = useState(false);
+
+  const to = "Loretta@firstresponderpsych.com";
+  const subject = encodeURIComponent("Holistic Wellness Program inquiry");
+  const body = encodeURIComponent(message);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const subject = "Holistic Wellness Program inquiry";
-    window.location.href = `mailto:Loretta@firstresponderpsych.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+    window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+    setTried(true);
   };
 
   return (
@@ -47,6 +52,19 @@ const ContactForm = () => {
               Submit
             </Button>
           </form>
+
+          {tried && (
+            <p className="mt-4 text-center text-foreground/80">
+              Email app didn't open? Send with{" "}
+              <a target="_blank" rel="noreferrer" className="text-accent hover:underline"
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${subject}&body=${body}`}>Gmail</a>
+              {" "}or{" "}
+              <a target="_blank" rel="noreferrer" className="text-accent hover:underline"
+                href={`https://outlook.live.com/mail/0/deeplink/compose?to=${to}&subject=${subject}&body=${body}`}>Outlook</a>
+              , or write to{" "}
+              <a href={`mailto:${to}`} className="text-accent hover:underline">{to}</a>
+            </p>
+          )}
 
           <div className="mt-10 text-center">
             <p className="text-navy font-semibold text-lg">

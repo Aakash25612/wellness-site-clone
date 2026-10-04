@@ -1,23 +1,14 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
 const ContactForm = () => {
-  const [formData, setFormData] = useState({
-    firstName: "",
-    lastName: "",
-    email: "",
-    phone: "",
-    message: ""
-  });
+  const [message, setMessage] = useState("");
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const { firstName, lastName, email, phone, message } = formData;
-    const subject = `Holistic Wellness Program inquiry - ${firstName} ${lastName}`;
-    const body = `Name: ${firstName} ${lastName}\nEmail: ${email}\nPhone: ${phone || "-"}\n\n${message}`;
-    window.location.href = `mailto:Loretta@firstresponderpsych.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const subject = "Holistic Wellness Program inquiry";
+    window.location.href = `mailto:Loretta@firstresponderpsych.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
   };
 
   return (
@@ -35,72 +26,20 @@ const ContactForm = () => {
               We're here when you're ready.
             </p>
           </div>
-          
+
           <form onSubmit={handleSubmit} className="space-y-6">
-            <div className="grid md:grid-cols-2 gap-6">
-              <div>
-                <label className="block text-foreground text-sm font-medium mb-2">
-                  First name<span className="text-destructive">*</span>
-                </label>
-                <Input
-                  type="text"
-                  required
-                  value={formData.firstName}
-                  onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
-                  className="bg-card border-border"
-                />
-              </div>
-              <div>
-                <label className="block text-foreground text-sm font-medium mb-2">
-                  Last name<span className="text-destructive">*</span>
-                </label>
-                <Input
-                  type="text"
-                  required
-                  value={formData.lastName}
-                  onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
-                  className="bg-card border-border"
-                />
-              </div>
-            </div>
-            
-            <div>
-              <label className="block text-foreground text-sm font-medium mb-2">
-                Email<span className="text-destructive">*</span>
-              </label>
-              <Input
-                type="email"
-                required
-                value={formData.email}
-                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                className="bg-card border-border"
-              />
-            </div>
-            
-            <div>
-              <label className="block text-foreground text-sm font-medium mb-2">
-                Phone
-              </label>
-              <Input
-                type="tel"
-                value={formData.phone}
-                onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                className="bg-card border-border"
-              />
-            </div>
-            
             <div>
               <label className="block text-foreground text-sm font-medium mb-2">
                 Message
               </label>
               <Textarea
                 rows={5}
-                value={formData.message}
-                onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                value={message}
+                onChange={(e) => setMessage(e.target.value)}
                 className="bg-card border-border resize-none"
               />
             </div>
-            
+
             <Button
               type="submit"
               className="w-full bg-navy text-cream hover:bg-navy-light py-6 text-lg font-medium uppercase tracking-wider"
@@ -108,7 +47,7 @@ const ContactForm = () => {
               Submit
             </Button>
           </form>
-          
+
           <div className="mt-10 text-center">
             <p className="text-navy font-semibold text-lg">
               Need help right now? 24/7 CALL{" "}

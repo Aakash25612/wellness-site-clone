@@ -14,8 +14,10 @@ const ContactForm = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Form submitted:", formData);
-    // Handle form submission
+    const { firstName, lastName, email, phone, message } = formData;
+    const subject = `Holistic Wellness Program inquiry - ${firstName} ${lastName}`;
+    const body = `Name: ${firstName} ${lastName}\nEmail: ${email}\nPhone: ${phone || "-"}\n\n${message}`;
+    window.location.href = `mailto:Loretta@firstresponderpsych.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   return (

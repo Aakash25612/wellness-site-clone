@@ -5,7 +5,6 @@ import { DollarSign, Salad, Heart, Brain, Users, Dumbbell } from "lucide-react";
 import teamSilhouetteHero from "@/assets/team-silhouette-hero.jpg";
 import ginaGallivanPhoto from "@/assets/gina-gallivan-photo.jpg";
 import debraBennettPhoto from "@/assets/gina-gallivan.jpg";
-import jeffreyMilleganPhoto from "@/assets/team/jeffrey-millegan.png";
 import shonnaHillPhoto from "@/assets/team/shonna-hill.png";
 import alejandroZavalaPhoto from "@/assets/team/alejandro-zavala.png";
 import austinGrinbergPhoto from "@/assets/team/austin-grinberg.png";
@@ -28,7 +27,6 @@ import joeStableyPhoto from "@/assets/team/joe-stabley.png";
 import jonathanChiaPhoto from "@/assets/team/jonathan-chia.png";
 import raulAlarconPhoto from "@/assets/team/raul-alarcon.png";
 import ishVerveraPhoto from "@/assets/team/ish-ververa.png";
-import jasonHymesPhoto from "@/assets/team/jason-hymes.png";
 import barbaraPavloPhoto from "@/assets/team/barbara-pavlo.png";
 
 // Leadership
@@ -59,18 +57,6 @@ const clinicalTeamSection = {
           image: danielDuelPhoto
         },
         {
-          name: "Jeffrey Millegan, M.D. MPH DFAPA, CAPT(ret)",
-          role: "Board Certified Psychiatrist",
-          bio: "Dr. Millegan recently retired from a 21 year career with the Navy that included 2 tours to Iraq, serving as the Navy Psychiatry Specialty Leader and being awarded the Tri-Service Psychiatry lifetime achievement award, Navy Psychiatry lifetime achievement award and Military Health System Trailblazer Award.",
-          image: jeffreyMilleganPhoto
-        },
-        {
-          name: "Jason Hymes, M.D., MPH, FAPCM, FASAM, QME",
-          role: "Medical Director",
-          bio: "Dr. Jason Hymes is a Harvard-trained, board-certified physician with over 40 years of experience in addiction and pain medicine. As Medical Director, he provides expert oversight of withdrawal management, complex medical care, and integrated treatment to support optimal outcomes for first responders and high-performance professionals.",
-          image: jasonHymesPhoto
-        },
-        {
           name: "Joe Stabley",
           role: "Psychiatric Physician's Assistant, Former Combat Medic & Combat Veteran",
           bio: "Joe is a board-certified Physician Assistant with extensive experience in psychiatry, addiction medicine, and trauma-informed care, including work in residential, inpatient, and correctional treatment settings. A retired U.S. Army Special Forces medic and former Battalion Medical Officer, he brings deep operational, medical, and leadership expertise to the care of first responders, veterans, and high-risk populations. His clinical approach integrates psychopharmacology, addiction treatment, and lifestyle medicine within a collaborative, whole-person model of care.",
@@ -90,7 +76,7 @@ const clinicalTeamSection = {
         {
           name: "Loretta Gilmore",
           role: "Program Director",
-          bio: "Loretta Gilmore is Program Director of The Ultimate Wellness Program Intensive Outpatient Program.",
+          bio: "Loretta brings experience in behavioral health program operations, client care coordination, and residential substance use treatment, with a specialized focus on first responders. As Program Director, she oversees program operations and works closely with multidisciplinary teams to ensure coordinated, compassionate, and effective care. Her understanding of the unique challenges faced by first responders supports a treatment environment focused on healing, resilience, and lasting recovery.",
           image: lorettaGilmorePhoto
         }
       ]

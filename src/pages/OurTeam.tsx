@@ -5,28 +5,24 @@ import { DollarSign, Salad, Heart, Brain, Users, Dumbbell } from "lucide-react";
 import teamSilhouetteHero from "@/assets/team-silhouette-hero.jpg";
 import ginaGallivanPhoto from "@/assets/gina-gallivan-photo.jpg";
 import debraBennettPhoto from "@/assets/gina-gallivan.jpg";
-import alanCortes from "@/assets/alan-cortes.jpg";
 import jeffreyMilleganPhoto from "@/assets/team/jeffrey-millegan.png";
 import shonnaHillPhoto from "@/assets/team/shonna-hill.png";
 import alejandroZavalaPhoto from "@/assets/team/alejandro-zavala.png";
 import austinGrinbergPhoto from "@/assets/team/austin-grinberg.png";
-import gabeLaraPhoto from "@/assets/team/gabe-lara.png";
+import gabeLiraPhoto from "@/assets/team/gabe-lara.png";
 import londonMcBridePhoto from "@/assets/team/london-mcbride.png";
 import jasonLoyaPhoto from "@/assets/team/jason-loya.png";
 import ericHydePhoto from "@/assets/team/eric-hyde.png";
 import lindaBrianSeitzPhoto from "@/assets/team/linda-brian-seitz.png";
-import georgeCruzPhoto from "@/assets/team/george-cruz.png";
-import braunsonLillyPhoto from "@/assets/team/braunson-lilly.png";
 import jannaPaynePhoto from "@/assets/team/janna-payne.png";
-import jeanineMangognaPhoto from "@/assets/team/jeanine-mangogna.png";
 import danSukolPhoto from "@/assets/team/dan-sukol.png";
 import markWershingPhoto from "@/assets/team/mark-wershing.png";
 import michelleTascoePhoto from "@/assets/team/michelle-tascoe.png";
 import drDisienaPhoto from "@/assets/team/dr-disiena.png";
 import ranaParkerPhoto from "@/assets/team/rana-parker.png";
 import samReedPhoto from "@/assets/team/sam-reed.png";
-import danielDuellPhoto from "@/assets/team/daniel-duell.png";
-import jordanAronoffPhoto from "@/assets/team/jordan-aronoff.png";
+import danielDuelPhoto from "@/assets/team/daniel-duell.png";
+import lorettaGilmorePhoto from "@/assets/team/loretta-gilmore.jpg";
 
 import joeStableyPhoto from "@/assets/team/joe-stabley.png";
 import jonathanChiaPhoto from "@/assets/team/jonathan-chia.png";
@@ -57,10 +53,10 @@ const clinicalTeamSection = {
       subtitle: "Medical Director",
       members: [
         {
-          name: "Daniel Duell, M.D.",
+          name: "Daniel Duel, M.D.",
           role: "Board Certified Psychiatrist",
-          bio: "Dr. Duell is a board-certified psychiatrist specializing in trauma- and addiction-focused psychiatric care for first responders, including medication-assisted treatment when indicated. His approach emphasizes precise diagnosis and the lowest effective use of medication within an integrated, whole-person treatment model.",
-          image: danielDuellPhoto
+          bio: "Dr. Duel is a board-certified psychiatrist specializing in trauma- and addiction-focused psychiatric care for first responders, including medication-assisted treatment when indicated. His approach emphasizes precise diagnosis and the lowest effective use of medication within an integrated, whole-person treatment model.",
+          image: danielDuelPhoto
         },
         {
           name: "Jeffrey Millegan, M.D. MPH DFAPA, CAPT(ret)",
@@ -92,10 +88,10 @@ const clinicalTeamSection = {
       subtitle: "Program Director",
       members: [
         {
-          name: "Jordan Aronoff",
+          name: "Loretta Gilmore",
           role: "Program Director",
-          bio: "Jordan brings nearly a decade of healthcare leadership experience overseeing inpatient and outpatient treatment programs, with deep expertise in operations, quality assurance, and patient care systems. He has led multidisciplinary teams, managed complex clinical environments, and guided both daily operations and long-term strategic planning to ensure high standards of care, accountability, and program excellence.",
-          image: jordanAronoffPhoto
+          bio: "Loretta Gilmore is Program Director of The Ultimate Wellness Program Intensive Outpatient Program.",
+          image: lorettaGilmorePhoto
         }
       ]
     },
@@ -124,12 +120,6 @@ const clinicalTeamSection = {
           role: "Licensed Clinical Psychologist",
           bio: "Dr. Barbara C. Pavlo is a licensed clinical psychologist with over 25 years of experience as a therapist, educator, consultant, and speaker. She has served as a police psychologist with the Los Angeles Police Department since 2006, providing clinical care and consulting on high-risk incidents, including SWAT barricades and hostage negotiations. A recognized expert in police morale, Dr. Pavlo has worked extensively with officers and mental health professionals and co-authored The Blue Morale Project, a key reference in the field. She was awarded the LAPD Meritorious Award for her contributions to officer suicide prevention.",
           image: barbaraPavloPhoto
-        },
-        {
-          name: "Alan Cortes, LMFT",
-          role: "Trauma and Addiction Counselor",
-          bio: "Alan works with individuals facing substance use and co-occurring mental health challenges, with a focus on stability, accountability, and long-term recovery. His approach is direct, structured, and grounded in evidence-based treatment, integrating CBT, DBT, Narrative Therapy, and EMDR to support sustainable change.",
-          image: alanCortes
         }
       ]
     },
@@ -151,17 +141,14 @@ const clinicalTeamSection = {
 const peerSupportWellnessTeam = {
   title: "Peer Support & Wellness Team",
   members: [
-    { name: "Gabe Lara", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", bio: "With decades of law enforcement experience, Gabe brings firsthand understanding of the challenges faced by first responders.", image: gabeLaraPhoto },
+    { name: "Gabe Lira", role: "Regional Peer Support Leader & Case Manager, Retired Police Sgt.", bio: "With decades of law enforcement experience, Gabe brings firsthand understanding of the challenges faced by first responders.", image: gabeLiraPhoto },
     { name: "Ish Ververa", role: "Peer Support/Case Manager, Retired Police Lt.", bio: "Ish combines his extensive police background with compassionate peer support expertise.", image: ishVerveraPhoto },
     { name: "London McBride", role: "Peer Support/Case Manager, Retired Detective", bio: "London's investigative background and empathetic approach make him an invaluable team member.", image: londonMcBridePhoto },
     { name: "Jason Loya", role: "Peer Support/Case Manager, Retired Assistant Fire Chief", bio: "Jason understands the unique pressures of fire service and helps firefighters navigate their recovery.", image: jasonLoyaPhoto },
     { name: "Eric Hyde", role: "Peer Support/Case Manager, Retired Lt.", bio: "Eric's leadership experience translates into effective support for those in crisis.", image: ericHydePhoto },
     { name: "Linda & Brian Seitz", role: "Retired Police Captain", bio: "This dynamic duo brings combined decades of police experience and couples counseling expertise.", image: lindaBrianSeitzPhoto },
     { name: "Jonathan Chia", role: "Army Veteran/Wellness Pioneer & Co-Founder, Reality Center", bio: "Jonathan brings innovative wellness technology and veteran-focused healing approaches.", image: jonathanChiaPhoto },
-    { name: "George Cruz", role: "Personal Trainer", bio: "George specializes in trauma-informed fitness training that rebuilds physical and mental resilience.", image: georgeCruzPhoto },
-    { name: "Braunson Lilly", role: "Nutritionist and Biohacker", bio: "Braunson optimizes healing through cutting-edge nutrition and biohacking strategies.", image: braunsonLillyPhoto },
     { name: "Janna Payne", role: "Workers' Comp Specialist", bio: "Janna navigates the complex workers' compensation system to ensure you get the coverage you deserve.", image: jannaPaynePhoto },
-    { name: "Jeanine Mangogna", role: "Trauma-Informed Yoga Instructor", bio: "Jeanine guides gentle, body-aware yoga practices designed for trauma recovery.", image: jeanineMangognaPhoto },
     { name: "Rana Parker", role: "Law Enforcement/Shift Work Specialist", bio: "Rana addresses the unique health challenges of shift work and irregular schedules.", image: ranaParkerPhoto },
     { name: "Dr. Douglas DiSiena", role: "Chiropractic, Brain Wellness & Nutrition", bio: "Dr. DiSiena provides holistic physical and neurological wellness support.", image: drDisienaPhoto },
     { name: "Sam Reed", role: "Lieutenant/Group Facilitator", bio: "Sam facilitates powerful group sessions that build connection and shared healing.", image: samReedPhoto },

@@ -6,7 +6,6 @@ import teamSilhouetteHero from "@/assets/team-silhouette-hero.jpg";
 import ginaGallivanPhoto from "@/assets/gina-gallivan-photo.jpg";
 import debraBennettPhoto from "@/assets/gina-gallivan.jpg";
 import shonnaHillPhoto from "@/assets/team/shonna-hill.png";
-import alejandroZavalaPhoto from "@/assets/team/alejandro-zavala.png";
 import austinGrinbergPhoto from "@/assets/team/austin-grinberg.png";
 import gabeLiraPhoto from "@/assets/team/gabe-lara.png";
 import londonMcBridePhoto from "@/assets/team/london-mcbride.png";
@@ -95,12 +94,6 @@ const clinicalTeamSection = {
     {
       subtitle: "Trauma and Addiction Counselors",
       members: [
-        {
-          name: "Alejandro Zavala, Psy.D., LMFT, CAADC II",
-          role: "Trauma and Addiction Counselor",
-          bio: "Dr. Zavala has over 12 years of experience treating trauma, substance use disorders, and stress-related conditions. His clinical work focuses on first responders and high-risk populations, with expertise in suicide prevention, addiction treatment, and culturally competent care. He is known for creating psychologically safe, direct, and effective treatment environments that support recovery, resilience, and long-term functioning.",
-          image: alejandroZavalaPhoto
-        },
         {
           name: "Barbara Pavlo, Psy.D.",
           role: "Licensed Clinical Psychologist",
